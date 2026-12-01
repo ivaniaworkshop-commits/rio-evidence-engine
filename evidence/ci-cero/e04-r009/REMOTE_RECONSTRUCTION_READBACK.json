@@ -1,0 +1,36 @@
+{
+  "schema": "RIO_E04_R009_REMOTE_RECONSTRUCTION_READBACK/1",
+  "classification": "CROSS_PROVIDER_READBACK_GIT_CONTENT_RECONSTRUCTED_AND_VERIFIED",
+  "source_branch": "rio/e04-r009-certification-hold-20261201",
+  "source_branch_commit_before_readback_receipt": "c956abf40a574ab1b5ac8f9dbb4912cf41c3c058",
+  "candidate_repo": "ivaniaworkshop-commits/rio-evidence-engine",
+  "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "candidate_tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+  "evidence_zip": {
+    "file_name": "E04_R009_EXACT_CANDIDATE_EVIDENCE.zip",
+    "bytes": 82937,
+    "sha256": "137bc7c1db4f610415fe1d542dea229627deb9e9cc5285108ec90a1bab5d24a1",
+    "part_count": 10,
+    "readback_reconstruction": "PASS",
+    "bytewise_matches_original": "PASS",
+    "zip_crc": "PASS",
+    "manifest_records": 54,
+    "zip_member_count": 55,
+    "sha256_and_byte_length_for_each_of_54_entries": "PASS",
+    "verified_by": "Vercel Sandbox git fetch/show from remote GitHub; reconstructed and compared originals",
+    "sandbox_session": "sbx_p4mofTknU8NVUi0ctV4bEN7DArns"
+  },
+  "unsigned_receipt": {
+    "sha256": "b53d4c23bd1f70671bf24490490479d12a69f0d83c87eeb865efcb24204676f6",
+    "exact_readback": "PASS"
+  },
+  "training": {
+    "sha256": "75a15d448552247dee48e0e2e0654663b86a20fa2e294a1cb61b6b9c852796d2",
+    "exact_readback": "PASS"
+  },
+  "CI_CERO_CERTIFICATION": "HOLD",
+  "never_use_old_r008_254_to_certify_new_sha": true,
+  "github_actions_started_by_e04": false,
+  "main_modified_by_e04": false,
+  "production_modified_by_e04": false
+}
