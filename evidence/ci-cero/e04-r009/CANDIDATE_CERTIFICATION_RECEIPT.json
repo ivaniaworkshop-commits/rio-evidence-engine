@@ -1,0 +1,152 @@
+{
+  "CI_CERO_CERTIFICATION": "HOLD",
+  "adversarial": {
+    "exit_code": 0,
+    "fresh_exact_candidate_test_cases": 18,
+    "historical_374_reuse": "DENIED",
+    "historical_r008_reuse": "DENIED",
+    "http_200_as_CI": "DENIED",
+    "log_sha256": "a6147231e2bf81095dc77f35b1a1e296d62f855dc4f2a094ae5b29f9840c5d68",
+    "passed": 18,
+    "sha_repo_manifest_substitution": "DENIED"
+  },
+  "candidate": {
+    "approved_parser_patch_sha256": "3ff88ba17f0b8f229b7682495f91070ee903315bcfd25e8d675861bb50cd0cd3",
+    "changed_files": [
+      "rio_evidence/core.py",
+      "MANIFEST.json"
+    ],
+    "manifest_sha256": "96707afc30641d596a2aa8b80740200f827e6602c2c3e11012a265d6a2045b02",
+    "manifest_verified_files": 198,
+    "parent_sha": "da61765487ecafb192411ff42cb00475e65fc260",
+    "patched_file": "rio_evidence/core.py",
+    "repo": "ivaniaworkshop-commits/rio-evidence-engine",
+    "repository_id": 1440005158,
+    "sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "source_tree_clean": true,
+    "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f"
+  },
+  "classification": "UNSIGNED_HOLD_FRESH_CANDIDATE_EXECUTED",
+  "crypto_certificate": {
+    "registered_public_key": null,
+    "revocation_checked": false,
+    "runner_key_id": null,
+    "signature": null,
+    "signed_result_receipt": "NOT_AVAILABLE"
+  },
+  "delta": {
+    "authorized_delta_sha256": "NOT_SIGNED",
+    "canonical_proposed_delta_sha256": "UNKNOWN_NOT_RECOMPUTED_WITH_E03_CONTRACT",
+    "raw_git_diff_bytes": 1775,
+    "raw_git_diff_is_authorized_delta": false,
+    "raw_git_diff_sha256": "193d7b0bfc7499cb2052120fbc435fab790178b0a446ae29be7ce739716273c8"
+  },
+  "e03_r007_freeze": {
+    "external_authorization": "HOLD",
+    "received": "NOT_FOUND_IN_GITHUB_READS_AT_RECEIPT_GENERATION",
+    "signature": "NOT_OBSERVED",
+    "source_commit_git_signature": "UNSIGNED"
+  },
+  "gates": [
+    "HOLD_E03_R007_FREEZE_RECEIPT_SIGNED_NOT_VERIFIED",
+    "HOLD_RUNNER_CRYPTO_IDENTITY_AND_SIGNATURE",
+    "HOLD_PYTHON310_PINNED_TORCH_STRICT_UNAVAILABLE",
+    "HOLD_R007_SEVEN_REVIEW_REQUIRE_COVERAGE_OR_POLICY_ACCEPTANCE",
+    "HOLD_H08_EXTERNAL_INDEPENDENT_EVALUATION",
+    "HOLD_E03_DELTA_AND_OWNER_AUTHORITY_NOT_VERIFIED"
+  ],
+  "github_actions_started": false,
+  "h00": {
+    "commands_exit_code_zero": 22,
+    "executed_commands": 22,
+    "github_actions_started": false,
+    "h08_independent_external": "BLOCKED_NO_EXTERNAL_HOLDOUT_AS_EXPECTED",
+    "ledger_sha256": "dee4db921ef7e0b86de4bcb85cfb45d3ed898f1e0ca0c1fcdf6ce5dfcadec22f",
+    "promotion": "DENIED"
+  },
+  "main_modified": false,
+  "observed_at_utc_sandbox_clock": "2026-12-01T05:29:38.888799+00:00",
+  "policy": {
+    "github_actions": "DENY_NO_EXECUTION",
+    "v3_sha256": "376f13f1c20f3dcccf1f6c69c9ea1d3ecdaefd1fd40664db1fd4fed364d5bb1f"
+  },
+  "production_modified": false,
+  "r007": {
+    "finding_paths": [
+      "evaluation/semantic_fixture.jsonl",
+      "model/byte_gru.pt",
+      "model/extraction_gru.pt",
+      "model/weighted_extraction_gru.pt",
+      "training/answer_matrix.jsonl",
+      "training/extraction_dev.jsonl",
+      "training/extraction_train.jsonl"
+    ],
+    "findings_count": 7,
+    "normative_acceptance": "NOT_FOUND",
+    "router_exit_code": 2,
+    "scanner_result": "REVIEW",
+    "supplemental_artifact_checks": "7/7 STRUCTURAL+RESTRICTED_TENSORS+JSONL_PASS_NOT_SEMANTIC_EQUIVALENCE",
+    "supplemental_report_sha256": "709a8c8e29b3706c59f71550796217f9ca18a49f4d1dad87082148558d158506"
+  },
+  "readback_status": "PENDING_REMOTE_AT_TIME_OF_GENERATION",
+  "runner": {
+    "composite_runner_software_sha": "NOT_VERIFIABLY_ATTESTED",
+    "cryptographic_runner_identity": "NOT_ACCREDITED",
+    "execution_network_policy": "deny-all",
+    "note": "runner software/source digests are not candidate SHA and not signing identity",
+    "provider": "VERCEL_SANDBOX",
+    "r007_scanner_source_sha256": "e891dcb956da328ec6c4d1cbaaff78d576d1f835dd92abeb7fab40e9b3ef0b1a",
+    "router_source_sha256": "789f76107dba6cc05dfbaef3a6e145b684ef14aa9dc27288bc35ee21483cc689",
+    "sandbox_image_sha256": "ab5c366dfa74a8f0b32686114c4abaf24b5870ff6a1edb4ccb174eae85a556cd",
+    "session_id": "sbx_p4mofTknU8NVUi0ctV4bEN7DArns"
+  },
+  "schema": "CANDIDATE_CERTIFICATION_RECEIPT/E04-R009",
+  "send_to_e01_e02_as_certification": "DENY",
+  "test_runs": [
+    {
+      "python": "3.10.22",
+      "strict_exit_code": 2,
+      "strict_log_sha256": "3b0b83ec0ee9ada24fe8b8f9524926172f7e8e64892f34d641aded13df27d191",
+      "strict_status": "BLOCKED_MISSING_TEST_DEPENDENCIES",
+      "torch_dependency": "BLOCKED_CP310_WHEEL_NOT_AVAILABLE",
+      "unittest_discovered": 254,
+      "unittest_exit_code": 0,
+      "unittest_log_sha256": "a96842890432c1f9b99cf8b2ee572ad1cee653f5f66b9b7974e9fefb37564cc2",
+      "unittest_passed": 243,
+      "unittest_skipped": 11
+    },
+    {
+      "failed": 0,
+      "log_sha256": "1e3d6a2accde1a1c7e31b63206aaf7efe113133d9b496acf982f2b4c352d6f13",
+      "python": "3.11.18",
+      "skipped": 0,
+      "source_candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+      "status": "PASS_NO_SKIPS",
+      "strict_exit_code": 0,
+      "tested": 254,
+      "torch": "2.15.0+cpu"
+    },
+    {
+      "failed": 0,
+      "log_sha256": "657022113e3dc49e8971ddc8eb3c06f1748dea954d33160794471dc23b14a248",
+      "python": "3.12.16",
+      "skipped": 0,
+      "source_candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+      "status": "PASS_NO_SKIPS",
+      "strict_exit_code": 0,
+      "tested": 254,
+      "torch": "2.15.0+cpu"
+    },
+    {
+      "failed": 0,
+      "log_sha256": "1d3a18bd74d6544c5933a85818e7d1b8f55387a3bf3057befa7cff87300da38c",
+      "python": "3.14.4",
+      "skipped": 0,
+      "source_candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+      "status": "PASS_NO_SKIPS",
+      "strict_exit_code": 0,
+      "tested": 254,
+      "torch": "2.15.0+cpu"
+    }
+  ]
+}
