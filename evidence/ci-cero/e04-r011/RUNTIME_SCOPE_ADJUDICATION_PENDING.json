@@ -1,0 +1,124 @@
+{
+  "schema": "RIO_E04_R011_NORMATIVE_RUNTIME_SCOPE_MATRIX/1",
+  "classification": "PROPOSED_APPLICABILITY_DECISION_NOT_OWNER_APPROVAL",
+  "candidate": {
+    "repository": "ivaniaworkshop-commits/rio-evidence-engine",
+    "repository_id": 1440005158,
+    "sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "tree": "4ab1e36e9d3f23c0ae8983477ad938954efd150f"
+  },
+  "sources": [
+    {
+      "path": "README.md",
+      "ref": "candidate exact SHA",
+      "rule": "Python 3.10+ syntax; demo and CLI no third-party dependencies"
+    },
+    {
+      "path": "model/MODEL_CARD.md",
+      "ref": "candidate exact SHA",
+      "rule": "PyTorch CPU optional for neural commands, not standard-library core"
+    },
+    {
+      "path": "model/requirements-cpu.txt",
+      "ref": "candidate exact SHA",
+      "rule": "--index-url https://download.pytorch.org/whl/cpu; torch==2.15.0+cpu"
+    },
+    {
+      "path": "scripts/run_strict_tests.py",
+      "ref": "candidate exact SHA",
+      "rule": "torch + Node + 3 .pt required; any missing dependency, failed test or SKIP means strict FAIL"
+    },
+    {
+      "path": ".github/workflows/h00-integrity.yml",
+      "ref": "candidate exact SHA",
+      "rule": "strict-torch in separate Ubuntu 24.04 job; no explicit Python version matrix, not executed as GitHub Actions by R011"
+    },
+    {
+      "path": "canon/RIO_CI_CERO_FIRST_NON_ACTIONS_POLICY_V3.json",
+      "ref": "rio V115",
+      "rule": "PINNED_R007_STATIC + local deterministic regression + persistence and readback; no automatic Actions"
+    }
+  ],
+  "matrix": [
+    {
+      "runtime": "CPython 3.10.22",
+      "function": "stdlib core CLI",
+      "contract": "Python 3.10+ syntax",
+      "obligation": "CORE_COMPATIBILITY_DECLARED",
+      "evidence": "R009 stdlib subset 243 PASS, 11 torch SKIP; not a full zero-skip suite",
+      "gate": "PARTIAL_HISTORY_NOT_NEW_R011"
+    },
+    {
+      "runtime": "CPython 3.10.22",
+      "function": "neural strict with declared dependency",
+      "contract": "torch==2.15.0+cpu",
+      "obligation": "MATRIX_MEMBERSHIP_NOT_EXPLICIT_IN_RETRIEVED_NORMATIVE_SOURCES",
+      "evidence": "R010 resolver cp310 wheel absent; 11 historical SKIP; alternative torch2.9.1+cpu experimental 254 PASS",
+      "gate": "HOLD_SCOPE_OR_SUCCESSOR_DEPENDENCY"
+    },
+    {
+      "runtime": "CPython 3.11.18",
+      "function": "neural strict",
+      "contract": "torch==2.15.0+cpu",
+      "obligation": "WHEN_PROFILE_REQUIRED_NO_SKIP",
+      "evidence": "R009 historical 254/254 PASS, 0 SKIP",
+      "gate": "HISTORICAL_PASS_NOT_FRESH_R011"
+    },
+    {
+      "runtime": "CPython 3.12.16",
+      "function": "neural strict",
+      "contract": "torch==2.15.0+cpu",
+      "obligation": "WHEN_PROFILE_REQUIRED_NO_SKIP",
+      "evidence": "R009 historical 254/254 PASS, 0 SKIP; new R011 format checker Python3.12.16 torch2.15.0+cpu 7/7",
+      "gate": "FORMAT_ONLY_PASS_NOT_WHOLE_SUITE_RERUN"
+    },
+    {
+      "runtime": "CPython 3.14.4",
+      "function": "neural strict",
+      "contract": "torch==2.15.0+cpu",
+      "obligation": "WHEN_PROFILE_REQUIRED_NO_SKIP",
+      "evidence": "R009 historical 254/254 PASS, 0 SKIP",
+      "gate": "HISTORICAL_PASS_NOT_FRESH_R011"
+    },
+    {
+      "runtime": "Any",
+      "function": "R007 native scanner",
+      "contract": "CI Cero V3 + routing V2",
+      "obligation": "PRESERVE_REVIEW_OUTCOME",
+      "evidence": "7 R007 REVIEW unchanged; R011 format-aware 7/7 scoped PASS",
+      "gate": "HOLD_PENDING_SIGNED_NORMATIVE_COMPANION_ACCEPTANCE"
+    },
+    {
+      "runtime": "Any",
+      "function": "H08 external semantic capability",
+      "contract": "H08_INDEPENDENT_GATE_R001",
+      "obligation": "EXTERNAL_EVALUATION_OR_NORMATIVE_SCOPE_DECISION",
+      "evidence": "No independent holdout; no E06 verdict located",
+      "gate": "HOLD_SCOPE_UNKNOWN"
+    }
+  ],
+  "pending_owner_decision": {
+    "question": "Does mandatory strict-torch include Python 3.10, despite no H00 matrix and optional neural profile?",
+    "options": [
+      {
+        "option": "SCOPE_CORE_AND_OPTIONAL_NEURAL_SEPARATELY",
+        "precondition": "Owner/E01-E02 signed applicability judgment with authority; explicit defined default Python runtime",
+        "does_not_claim": "11 SKIP PASS",
+        "effect": "3.10 core may be separately covered without requiring unavailable torch cp310; strict neural remains on supported pinned runtime"
+      },
+      {
+        "option": "REQUIRE_NEURAL_PY310",
+        "precondition": "E03 new candidate commit with reviewed conditional PyTorch pin or other supported runtime",
+        "effect": "Requires re-freeze, dependency vulnerability/provenance review and fresh CI, no silent change"
+      }
+    ],
+    "decision": "PENDING_SIGNATURE",
+    "policy_exception_created": false
+  },
+  "H08": {
+    "E06_readback": "NOT_FOUND_IN_QUERIED_GITHUB_BRANCHES_AT_R011",
+    "applies_to_parser_only_change": "UNKNOWN_REQUIRES_AUTHORITY",
+    "automatic_exemption": false
+  },
+  "overall": "RUNTIME_SCOPE_ADJUDICATION_PENDING"
+}
