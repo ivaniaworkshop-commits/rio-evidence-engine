@@ -1,0 +1,230 @@
+{
+  "schema": "RIO_E04_R009_PRECHECK_NEGATIVE_TESTS/1",
+  "classification": "DETERMINISTIC_JS_TOOL_EXECUTION_NOT_CANDIDATE_CI",
+  "tested_cases": 23,
+  "passed": 23,
+  "failed": 0,
+  "source_code_path": "evidence/ci-cero/e04-r009/R009_EXACT_CANDIDATE_PREFLIGHT.mjs",
+  "fixture": "Synthetic test inputs; dummy 'b'*40 SHA, 'd'*64 hashes are NOT real identities",
+  "historical_SHA_reuse_guard": "PASS",
+  "readme_compatibility_note": "Python 3.10+ syntax declared; R009 cannot assume 3.10/3.11 covered",
+  "entries": [
+    {
+      "name": "current_E03_branch_is_old_SHA_no_new_freeze",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "HISTORICAL_CANDIDATE_REJECTED",
+      "observed_blockers": [
+        "HISTORICAL_CANDIDATE_REJECTED"
+      ]
+    },
+    {
+      "name": "freeze_missing",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "FREEZE_RECEIPT_NOT_RETRIEVED",
+      "observed_blockers": [
+        "FREEZE_RECEIPT_NOT_RETRIEVED",
+        "CANDIDATE_SHA_UNKNOWN",
+        "FREEZE_REPOSITORY_SCOPE_MISMATCH",
+        "GIT_COMMIT_FREEZE_SHA_MISMATCH",
+        "TREE_FREEZE_SHA_MISMATCH",
+        "MANIFEST_FREEZE_SHA_MISMATCH",
+        "DELTA_FREEZE_SHA_MISMATCH",
+        "POLICY_SHA_MISSING",
+        "FREEZE_SIGNATURE_UNVERIFIED",
+        "RESULTS_PROVENANCE_SHA_MISMATCH"
+      ]
+    },
+    {
+      "name": "foreign_repo",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "FREEZE_REPOSITORY_SCOPE_MISMATCH",
+      "observed_blockers": [
+        "FREEZE_REPOSITORY_SCOPE_MISMATCH"
+      ]
+    },
+    {
+      "name": "foreign_repo_id",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "GIT_REPOSITORY_SCOPE_MISMATCH",
+      "observed_blockers": [
+        "GIT_REPOSITORY_SCOPE_MISMATCH"
+      ]
+    },
+    {
+      "name": "substituted_commit",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "GIT_COMMIT_FREEZE_SHA_MISMATCH",
+      "observed_blockers": [
+        "GIT_COMMIT_FREEZE_SHA_MISMATCH"
+      ]
+    },
+    {
+      "name": "substituted_tree",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "TREE_FREEZE_SHA_MISMATCH",
+      "observed_blockers": [
+        "TREE_FREEZE_SHA_MISMATCH"
+      ]
+    },
+    {
+      "name": "substituted_manifest",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "MANIFEST_FREEZE_SHA_MISMATCH",
+      "observed_blockers": [
+        "MANIFEST_FREEZE_SHA_MISMATCH"
+      ]
+    },
+    {
+      "name": "substituted_delta",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "DELTA_FREEZE_SHA_MISMATCH",
+      "observed_blockers": [
+        "DELTA_FREEZE_SHA_MISMATCH"
+      ]
+    },
+    {
+      "name": "wrong_patch",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "R008_EXACT_PATCH_NOT_VERIFIED",
+      "observed_blockers": [
+        "R008_EXACT_PATCH_NOT_VERIFIED"
+      ]
+    },
+    {
+      "name": "historical_374_results_reuse",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "HISTORICAL_RESULTS_OR_UNVERIFIED_FRESHNESS",
+      "observed_blockers": [
+        "PY312_FRESH_STRICT_GATE_NOT_PASSED",
+        "HISTORICAL_RESULTS_OR_UNVERIFIED_FRESHNESS"
+      ]
+    },
+    {
+      "name": "historical_R008_tests_reused",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "HISTORICAL_RESULTS_OR_UNVERIFIED_FRESHNESS",
+      "observed_blockers": [
+        "PY314_FRESH_STRICT_GATE_NOT_PASSED",
+        "HISTORICAL_RESULTS_OR_UNVERIFIED_FRESHNESS"
+      ]
+    },
+    {
+      "name": "runner_sha_conflation",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "RUNNER_SOFTWARE_SHA_UNRESOLVED_OR_CONFLATED",
+      "observed_blockers": [
+        "RUNNER_SOFTWARE_SHA_UNRESOLVED_OR_CONFLATED"
+      ]
+    },
+    {
+      "name": "runner_crypto_missing",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "RUNNER_CRYPTO_IDENTITY_UNVERIFIED",
+      "observed_blockers": [
+        "RUNNER_CRYPTO_IDENTITY_UNVERIFIED"
+      ]
+    },
+    {
+      "name": "freeze_signature_missing",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "FREEZE_SIGNATURE_UNVERIFIED",
+      "observed_blockers": [
+        "FREEZE_SIGNATURE_UNVERIFIED"
+      ]
+    },
+    {
+      "name": "python314_skipped",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "PY314_FRESH_STRICT_GATE_NOT_PASSED",
+      "observed_blockers": [
+        "PY314_FRESH_STRICT_GATE_NOT_PASSED"
+      ]
+    },
+    {
+      "name": "python312_failed",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "PY312_FRESH_STRICT_GATE_NOT_PASSED",
+      "observed_blockers": [
+        "PY312_FRESH_STRICT_GATE_NOT_PASSED"
+      ]
+    },
+    {
+      "name": "python310_contract_uncovered",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "PY310_COMPATIBILITY_REQUIRED_UNCOVERED",
+      "observed_blockers": [
+        "PY310_COMPATIBILITY_REQUIRED_UNCOVERED"
+      ]
+    },
+    {
+      "name": "python311_contract_uncovered",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "PY311_COMPATIBILITY_REQUIRED_UNCOVERED",
+      "observed_blockers": [
+        "PY311_COMPATIBILITY_REQUIRED_UNCOVERED"
+      ]
+    },
+    {
+      "name": "r007_seven_review_unresolved",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "H00_OR_R007_REVIEW_UNRESOLVED",
+      "observed_blockers": [
+        "H00_OR_R007_REVIEW_UNRESOLVED"
+      ]
+    },
+    {
+      "name": "h08_external_holdout_missing",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "H08_INDEPENDENT_HOLDOUT_NOT_VERIFIED",
+      "observed_blockers": [
+        "H08_INDEPENDENT_HOLDOUT_NOT_VERIFIED"
+      ]
+    },
+    {
+      "name": "receipt_signature_missing",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "RESULT_RECEIPT_SIGNATURE_UNVERIFIED",
+      "observed_blockers": [
+        "RESULT_RECEIPT_SIGNATURE_UNVERIFIED"
+      ]
+    },
+    {
+      "name": "http200_alone",
+      "test_passed": true,
+      "observed_state": "HOLD",
+      "expected_blocker": "HTTP_200_NOT_A_CERTIFICATION",
+      "observed_blockers": [
+        "H00_OR_R007_REVIEW_UNRESOLVED",
+        "HTTP_200_NOT_A_CERTIFICATION"
+      ]
+    },
+    {
+      "name": "synthetic_structural_success_not_certificate",
+      "test_passed": true,
+      "observed_state": "READY_FOR_INDEPENDENT_CRYPTO_AND_AUTHORITY_VERIFICATION_ONLY",
+      "expected_blocker": null,
+      "observed_blockers": []
+    }
+  ]
+}
