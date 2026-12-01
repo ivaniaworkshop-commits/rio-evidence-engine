@@ -1,0 +1,43 @@
+{
+  "schema": "RIO_E04_R008_REMOTE_READBACK/1.0",
+  "classification": "REMOTE_GITHUB_BYTES_FETCHED_RECONSTRUCTED_SHA256_VERIFIED",
+  "artifact_branch": "rio/e04-r008-parser-hardening-evidence-20261201",
+  "observed_remote_commit": "1a61eafd3da0beb679ecb056a1d9b2df6e9dfce1",
+  "remote_fetch_method": "git fetch origin refs/heads/rio/e04-r008-parser-hardening-evidence-20261201; git show FETCH_HEAD:path",
+  "remote_blob_sha1": {
+    "part01": "56b70f8ccd563da55b9fbedba6c33ce6ff4caad1",
+    "part02": "044ac94a0ae84c3990bd5d46f81c3408f9493e07",
+    "part03": "05db62e5f111a876d97769a2ea060f51c761d3a7",
+    "patch": "f1887b1961c8fd0f79e778352ebe325498b5fc62"
+  },
+  "archive": {
+    "format": "ZIP encoded in three concatenated base64 text parts",
+    "reconstructed_bytes": 30721,
+    "sha256": "69c2faf2b16b8774bef46a9df45cf55dc06a621d9466e78523956a0d10e872d9",
+    "bytewise_equals_sandbox_original": true,
+    "manifest_file_count": 24,
+    "zip_entries": 25,
+    "all_crc_pass": true,
+    "all_manifest_sha256_and_lengths_pass": true
+  },
+  "patch": {
+    "bytes": 1311,
+    "sha256": "3ff88ba17f0b8f229b7682495f91070ee903315bcfd25e8d675861bb50cd0cd3",
+    "bytewise_equals_source": true
+  },
+  "frozen_candidate": {
+    "sha": "da61765487ecafb192411ff42cb00475e65fc260",
+    "tree_sha": "95e6d558950d834b87239002e3d1c288a1eb36dd",
+    "worktree_clean": true
+  },
+  "observed_runner": {
+    "session": "sbx_YXiTgtJxhESxiITOs5Chgcp0aWSH",
+    "host": "VERCEL_SANDBOX",
+    "signature": "NOT_ACCREDITED"
+  },
+  "delivery": "PATCH_READY_FOR_REFREEZE",
+  "CI_CERO_CERTIFICATION": "HOLD",
+  "main_modified_by_e04": false,
+  "production_modified_by_e04": false,
+  "github_actions_started_by_e04": false
+}
