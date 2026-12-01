@@ -383,8 +383,8 @@
     },
     {
       "path": "rio_evidence/core.py",
-      "bytes": 14176,
-      "sha256": "14d30226f7050c2e08272d9ab2207bc949f3d1663d0dc3b101dd7be602ba797b"
+      "bytes": 14986,
+      "sha256": "b48f8644c6d86ff802fde30bea828e4d82fa96a9365c607bbb15947ffa16456e"
     },
     {
       "path": "rio_evidence/counted_graph.py",
