@@ -147,7 +147,7 @@ def validate_jsonl_bytes(path, raw):
             info={"tasks":row["tasks"],"durations":row["durations"]}
             longest,total,ids,deps=graph(info)
             ref=row["reference"];need(type(ref) is dict and set(ref)=={"case_id","critical_path_minutes","single_worker_minutes","path","explanation","scope"},"ANSWER_REFERENCE_SCHEMA")
-            need(ref["case_id"]==ident and ref["critical_path_minutes"]==longest and ref["single_worker_minutes"]==total,"ANSWER_ORACLE_MISMATCH")
+            need(ref["case_id"]==ident and type(ref["critical_path_minutes"]) is int and type(ref["single_worker_minutes"]) is int and ref["critical_path_minutes"]==longest and ref["single_worker_minutes"]==total,"ANSWER_ORACLE_MISMATCH")
             need(ref["scope"]=="AUTHORED_SCENARIO_DETERMINISTIC_REFERENCE_NOT_USER_MASTERY","ANSWER_REFERENCE_PROVENANCE")
             safe_text(ref["explanation"],1024)
             p=ref["path"];need(type(p) is list and 1<=len(p)<=len(ids) and len(set(p))==len(p) and all(x in ids for x in p),"ANSWER_PATH_SCHEMA")
@@ -260,6 +260,7 @@ def verify(root,script):
     depth_ok(manifest)
     need(type(manifest) is dict and type(manifest.get("files")) is list,"MANIFEST_SCHEMA")
     index={m["path"]:m for m in manifest["files"]}
+    need(len(index)==len(manifest["files"]),"MANIFEST_DUPLICATE_PATH")
     verified=pin_inputs(root,index)
     report={"schema":VERSION,"repo":REPO,"repository_id":REPO_ID,"candidate_sha":CANDIDATE,"tree_sha":TREE,"manifest_sha256":MANIFEST_SHA256,"checker_source_sha256":sha(script.read_bytes()),"scanner_r007":"REVIEW_PRESERVED","r007_seven_reviews_rewritten":False,"signed_authority":"NOT_PROVIDED","files":[]}
     cross={}
