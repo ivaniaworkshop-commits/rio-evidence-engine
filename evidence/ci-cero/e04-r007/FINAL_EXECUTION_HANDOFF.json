@@ -1,0 +1,160 @@
+{
+  "schema": "RIO_E04_R007_FINAL_EXECUTION_HANDOFF/1.0",
+  "round": "E04-R007",
+  "classification": "EXECUTION_OBSERVED_GITHUB_READBACK_VERIFIED_NOT_SIGNED",
+  "target_repository": "ivaniaworkshop-commits/rio-evidence-engine",
+  "repository_id": 1440005158,
+  "candidate": {
+    "sha": "da61765487ecafb192411ff42cb00475e65fc260",
+    "tree": "95e6d558950d834b87239002e3d1c288a1eb36dd",
+    "base": "e85b1e808081510a8267457c9b4aafeca064cb36",
+    "manifest_sha256": "4041d83e31c7ab609c51e48d50e165f2bb543f1e5ae94c985bd53a7860a2c2e1",
+    "working_tree_final": "CLEAN",
+    "candidate_commit_unchanged": true
+  },
+  "e03_r003": {
+    "metadata_reconciled": true,
+    "delta_sha256_reported": "1dcad1b39e436560c72933f452402370fc3220e4331abe39b956cbed90c6f9db",
+    "delta_independently_recomputed": false,
+    "policy_v3_sha256": "376f13f1c20f3dcccf1f6c69c9ea1d3ecdaefd1fd40664db1fd4fed364d5bb1f",
+    "policy_sha_directly_verified": true,
+    "freeze_receipt_primary": "NOT_RETRIEVED",
+    "signatures": "NOT_OBTAINED",
+    "target_ref": "refs/heads/rio/d014-publication-pilot",
+    "publication": "HOLD"
+  },
+  "repro": {
+    "input_bytes": 20002,
+    "input_sha256": "3db929a4dc6b1b0af06f354b74668f733c6ccece19f4d1cafbf375c37e5c7538",
+    "base_312": "EXIT_2_NESTING_TOO_DEEP",
+    "candidate_312": "EXIT_2_NESTING_TOO_DEEP",
+    "base_314": "EXIT_2_ROW_NOT_OBJECT",
+    "candidate_314": "EXIT_2_ROW_NOT_OBJECT",
+    "root_cause": "json.loads recursion semantics differ across Python interpreters; frozen source blobs identical"
+  },
+  "strict_tests": {
+    "frozen_python312": {
+      "tests": 254,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0
+    },
+    "frozen_python314": {
+      "tests": 254,
+      "failed": 1,
+      "skipped": 0,
+      "exit_code": 2,
+      "log_sha256": "950f5b39e45c5fed071a0ec40dc60c291c660b9dd2d7a1d019f843078a5b0255"
+    },
+    "isolated_patch_python312": {
+      "tests": 254,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "log_sha256": "e54f69569cd1211560a440940fdba53232975621b269db04aae7140db3df3fdf"
+    },
+    "isolated_patch_python314": {
+      "tests": 254,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "log_sha256": "2ead844a7af31e5b133e873127151277e51ffa3841e2c218886e9ba0a98bb21f"
+    }
+  },
+  "patch": {
+    "file": "PROPOSED_PARSER_DEPTH_FIX_NOT_APPLIED.patch",
+    "sha256": "3ff88ba17f0b8f229b7682495f91070ee903315bcfd25e8d675861bb50cd0cd3",
+    "git_blob": "f1887b1961c8fd0f79e778352ebe325498b5fc62",
+    "status": "TESTED_ONLY_NEW_SHA_REQUIRES_REFREEZE"
+  },
+  "evidence": {
+    "primary_zip_sha256": "e40c484832ad43ebff640bfb67e507c44f51365ffc3e1807e458161d1f3e9c55",
+    "primary_zip_parts": 4,
+    "primary_parts_remote_readback": "PASS_GIT_BLOB_EQUALITY",
+    "addendum_zip_sha256": "58d0dab3f31b273a2d28a145a8fe3fa24a870e1d7c872de9c3abf86df4ceb35d",
+    "addendum_parts": [
+      {
+        "file": "CROSS_RUNTIME_STRICT_ADDENDUM.zip.b64.part01.txt",
+        "blob": "f7b9695967c7bc25f40968980a484aafae816d7e",
+        "readback": "PASS"
+      },
+      {
+        "file": "CROSS_RUNTIME_STRICT_ADDENDUM.zip.b64.part02.txt",
+        "blob": "9c7ff6c29596b0472863b59234afb69c48b6d734",
+        "readback": "PASS"
+      }
+    ],
+    "addendum_reconstruction": "cat CROSS_RUNTIME_STRICT_ADDENDUM.zip.b64.part0{1,2}.txt | base64 -d > CROSS_RUNTIME_STRICT_ADDENDUM.zip",
+    "readback_method": "cross-provider GitHub blob SHA compared with Vercel prewrite byte-derived Git blob SHA"
+  },
+  "h00": {
+    "strict312": "PASS_NO_SKIPS",
+    "strict314_frozen": "FAIL_1",
+    "extra_h00_commands": "PASS",
+    "h08": "BLOCKED_NO_EXTERNAL_HOLDOUT_AS_EXPECTED",
+    "no_actions_started_by_e04": true
+  },
+  "r007": {
+    "scanner": "REVIEW_7",
+    "seven_static_audit": "PASS_STRUCTURAL_NOT_FULL_SEMANTIC",
+    "scanner_promoted": false
+  },
+  "runner_attribution": {
+    "host": "VERCEL_SANDBOX",
+    "session": "sbx_D0mXNzWsktQZ3iYJ5FwlMxFDVlof",
+    "network_during_tests": "deny-all",
+    "runner_key_pinned": false,
+    "signature": null,
+    "remote_signer_credential": "NOT_ACCREDITED",
+    "required_fields_for_future_attestation": [
+      "runner_key_id",
+      "runner_public_key_registration",
+      "trusted_host_claim",
+      "session_id",
+      "runner_software_sha",
+      "candidate_sha",
+      "candidate_tree_sha",
+      "manifest_sha256",
+      "policy_sha256",
+      "test_command_hashes",
+      "result_log_sha256",
+      "nonce",
+      "issued_at",
+      "expires_at",
+      "revocation_checked",
+      "signature",
+      "independent_readback"
+    ]
+  },
+  "debt": [
+    {
+      "type": "MATERIAL",
+      "gate": "FROZEN_PYTHON314_FUNCTIONAL_FAIL",
+      "resolution": "PROPOSE_NEW_COMMIT_AND_REFREEZE_ONLY_AFTER_OWNER_AUTHORIZATION"
+    },
+    {
+      "type": "MATERIAL",
+      "gate": "R007_REVIEW_7",
+      "resolution": "TRUSTED_SEMANTIC_COVERAGE_OR_EXPLICIT_NONPROMOTION"
+    },
+    {
+      "type": "MATERIAL",
+      "gate": "FREEZE_RECEIPT_SIGNED_AUTHORITY_UNVERIFIED",
+      "resolution": "E03_E02_E01_ATTESTATION"
+    },
+    {
+      "type": "MATERIAL",
+      "gate": "RUNNER_CRYPTOGRAPHIC_IDENTITY",
+      "resolution": "REGISTERED_EXTERNAL_KEY_INDEPENDENT_VERIFICATION"
+    },
+    {
+      "type": "MATERIAL",
+      "gate": "H08_EXTERNAL_HOLDOUT",
+      "resolution": "INDEPENDENT_EVALUATION_DATA"
+    }
+  ],
+  "CI_CERO_CERTIFICATION": "HOLD",
+  "GITHUB_ACTIONS_DISPATCHED_BY_E04": false,
+  "MAIN_WRITTEN": false,
+  "PRODUCTION_WRITTEN": false
+}
