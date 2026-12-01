@@ -1,0 +1,51 @@
+{
+  "schema": "RIO_E04_R010_NON_APPLIED_DELTA_PROPOSAL/1",
+  "target_repo": "ivaniaworkshop-commits/rio-evidence-engine",
+  "target_candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "status": "DRAFT_NOT_APPLIED_NOT_AUTHORIZED",
+  "decision_options": [
+    {
+      "id": "A",
+      "title": "Clarificar alcance normativo de PyTorch estricto respecto a Python 3.10",
+      "diff": "No source change: registrar decisión firmada E01/E02 de compatibilidad de motor estándar frente a matriz neuronal",
+      "evidence": "README 3.10+ syntax, PyTorch optional model; H00 strict-torch no Python version matrix",
+      "impact": "Evita imponer wheel inexistente como gate implícito, sin declarar que 11 SKIP pasaron",
+      "risk": "No autoriza ignorar una obligación externa no recuperada; requiere revisión del contrato global",
+      "next": "Adjudicación normativa firmada y readback; mantener explícita la cobertura limitada de 3.10"
+    },
+    {
+      "id": "B",
+      "title": "Habilitar Python 3.10 con pin neuronal alternativo en un sucesor E03",
+      "proposed_unapplied_change": {
+        "path": "model/requirements-cpu.txt",
+        "original": "torch==2.15.0+cpu",
+        "candidate_conditional_requirements": [
+          "torch==2.9.1+cpu; python_version < '3.11'",
+          "torch==2.15.0+cpu; python_version >= '3.11'"
+        ]
+      },
+      "evidence": "torch 2.9.1+cpu 254/254 PASS under 3.10.22 experimental",
+      "risk": "Downgrade and branch-specific runtime dependency; security/ABI/long-term support and wheel sha audit needed",
+      "next": "Separate PR and E03 successor SHA/tree/manifest, dependency provenance security, fresh cross-runtime strict gate"
+    },
+    {
+      "id": "C",
+      "title": "Resolver siete R007 REVIEW sin permitir extensiones a ciegas",
+      "diff": "Companion format-specific .jsonl/.pt checker signed and pinned; do not erase R007 report",
+      "risk": "Model weights and project-authored data prove integrity not global semantic safety",
+      "next": "Authoritative E01/E02 approval of exact checker version, paths, hashes, residual risk, signature and revocation"
+    },
+    {
+      "id": "D",
+      "title": "Determinar H08 applicability al parser-only fix",
+      "diff": "No change to candidate; explicit signed applicability decision",
+      "risk": "H08 improvement in semantic parser is unrelated to journal JSON depth; waiving by inference unacceptable",
+      "next": "E01/E02 signed decision; if applicable, external evaluator with hidden sealed holdout and attested candidate execution"
+    }
+  ],
+  "unauthorized_changes": false,
+  "github_actions": false,
+  "main_modified": false,
+  "production_modified": false,
+  "publication": "DENY"
+}
