@@ -1,0 +1,51 @@
+test_01_pin_literal_scope (test_r011_format_aware.GuardTests.test_01_pin_literal_scope) ... ok
+test_02_manifest_wrong_hash (test_r011_format_aware.GuardTests.test_02_manifest_wrong_hash) ... ok
+test_03_json_duplicate_top (test_r011_format_aware.GuardTests.test_03_json_duplicate_top) ... ok
+test_04_json_duplicate_nested (test_r011_format_aware.GuardTests.test_04_json_duplicate_nested) ... ok
+test_05_invalid_utf8 (test_r011_format_aware.GuardTests.test_05_invalid_utf8) ... ok
+test_06_invalid_json (test_r011_format_aware.GuardTests.test_06_invalid_json) ... ok
+test_07_unknown_case_field (test_r011_format_aware.GuardTests.test_07_unknown_case_field) ... ok
+test_08_newline_missing (test_r011_format_aware.GuardTests.test_08_newline_missing) ... ok
+test_09_crlf_denied (test_r011_format_aware.GuardTests.test_09_crlf_denied) ... ok
+test_10_big_line_denied (test_r011_format_aware.GuardTests.test_10_big_line_denied) ... ok
+test_11_big_total_denied (test_r011_format_aware.GuardTests.test_11_big_total_denied) ... ok
+test_12_json_nesting_denied (test_r011_format_aware.GuardTests.test_12_json_nesting_denied) ... ok
+test_13_nonfinite_denied (test_r011_format_aware.GuardTests.test_13_nonfinite_denied) ... ok
+test_14_wrong_provenance (test_r011_format_aware.GuardTests.test_14_wrong_provenance) ... ok
+test_15_duplicate_case_id (test_r011_format_aware.GuardTests.test_15_duplicate_case_id) ... ok
+test_16_graph_cycle (test_r011_format_aware.GuardTests.test_16_graph_cycle) ... ok
+test_17_graph_duplicate_id (test_r011_format_aware.GuardTests.test_17_graph_duplicate_id) ... ok
+test_18_graph_unexpected_duration (test_r011_format_aware.GuardTests.test_18_graph_unexpected_duration) ... ok
+test_19_extraction_target_tamper (test_r011_format_aware.GuardTests.test_19_extraction_target_tamper) ... ok
+test_20_extraction_signature_mismatch (test_r011_format_aware.GuardTests.test_20_extraction_signature_mismatch) ... ok
+test_21_extraction_split_swap (test_r011_format_aware.GuardTests.test_21_extraction_split_swap) ... ok
+test_22_extraction_kind_swap (test_r011_format_aware.GuardTests.test_22_extraction_kind_swap) ... ok
+test_23_answer_oracle_tamper (test_r011_format_aware.GuardTests.test_23_answer_oracle_tamper) ... ok
+test_24_answer_reference_provenance (test_r011_format_aware.GuardTests.test_24_answer_reference_provenance) ... ok
+test_25_unknown_path (test_r011_format_aware.GuardTests.test_25_unknown_path) ... ok
+test_26_pt_invalid_magic (test_r011_format_aware.GuardTests.test_26_pt_invalid_magic) ... ok
+test_27_pt_wrong_zip_prefix (test_r011_format_aware.GuardTests.test_27_pt_wrong_zip_prefix) ... ok
+test_28_pt_zip_duplicate_member (test_r011_format_aware.GuardTests.test_28_pt_zip_duplicate_member) ... ok
+test_29_pt_unknown_global_pickle (test_r011_format_aware.GuardTests.test_29_pt_unknown_global_pickle) ... ok
+test_30_pt_disallow_compression_bomb (test_r011_format_aware.GuardTests.test_30_pt_disallow_compression_bomb) ... ok
+test_31_pt_shape_fabrication_rejected (test_r011_format_aware.GuardTests.test_31_pt_shape_fabrication_rejected) ... /tmp/r011/venv312/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+ok
+test_32_pt_worker_digest_reject (test_r011_format_aware.GuardTests.test_32_pt_worker_digest_reject) ... ok
+test_33_untrusted_unexpected_entry (test_r011_format_aware.GuardTests.test_33_untrusted_unexpected_entry) ... ok
+test_34_fuzz_text_serialization (test_r011_format_aware.GuardTests.test_34_fuzz_text_serialization) ... ok
+test_35_new_corpus_case_reuse_not_candidate (test_r011_format_aware.GuardTests.test_35_new_corpus_case_reuse_not_candidate) ... ok
+test_36_null_h08_not_certified (test_r011_format_aware.GuardTests.test_36_null_h08_not_certified) ... ok
+test_37_every_file_substitution_denied_before_torch (test_r011_format_aware.GuardTests.test_37_every_file_substitution_denied_before_torch) ... ok
+test_38_symlink_denied (test_r011_format_aware.GuardTests.test_38_symlink_denied) ... ok
+test_39_manifest_scope_substitution_denied (test_r011_format_aware.GuardTests.test_39_manifest_scope_substitution_denied) ... ok
+test_40_repository_origin_spoof_denied (test_r011_format_aware.GuardTests.test_40_repository_origin_spoof_denied) ... ok
+test_41_candidate_sha_swap_denied (test_r011_format_aware.GuardTests.test_41_candidate_sha_swap_denied) ... ok
+test_42_candidate_tree_swap_denied (test_r011_format_aware.GuardTests.test_42_candidate_tree_swap_denied) ... ok
+test_43_dirty_repository_denied (test_r011_format_aware.GuardTests.test_43_dirty_repository_denied) ... ok
+test_44_checker_does_not_sign_or_promote (test_r011_format_aware.GuardTests.test_44_checker_does_not_sign_or_promote) ... ok
+
+----------------------------------------------------------------------
+Ran 44 tests in 0.905s
+
+OK
