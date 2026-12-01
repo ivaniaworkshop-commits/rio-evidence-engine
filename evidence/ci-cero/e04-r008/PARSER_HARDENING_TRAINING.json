@@ -1,0 +1,45 @@
+{
+  "model_weights_changed": false,
+  "proof_sources": "E04 R008 evidence bundle and pinned public GitHub sources",
+  "rules": [
+    {
+      "control": "Count unquoted structural delimiters before json.loads; strict bound depth 512; tests 511/512/513",
+      "evidence": "Deep nested JSON 3.12 vs 3.14 returns different error with identical base/candidate source",
+      "id": "PARSER_VERSION_INDEPENDENCE",
+      "status": "APPLIED_AND_TESTED"
+    },
+    {
+      "control": "Exact error type and message must match for non-depth cases",
+      "evidence": "1120 deterministic cases per runtime compare base/candidate/patched",
+      "id": "ERROR_CONTRACT_INVARIANCE",
+      "status": "2240_PAIRED_COMPARISONS_PASS"
+    },
+    {
+      "control": "Fault injection on disposable worktree; record failure without promoting mutant",
+      "evidence": "Engineered >= at 512 produces failure at boundary in both interpreters",
+      "id": "MUTATION_SENSITIVITY",
+      "status": "DETECTED_BOTH"
+    },
+    {
+      "control": "Archive readback, internal manifest SHA and ZIP CRC, not merely remote blob name",
+      "evidence": "Two R007 archives reconstructed from original GitHub base64 parts and SHA verified",
+      "id": "PERSISTENCE_REBUILD",
+      "status": "PASS"
+    },
+    {
+      "control": "No implicit waiver; target 3.12 and 3.14 deterministically",
+      "evidence": "README 3.10+; H00 invokes unpinned python3; V3 has no runtime exception",
+      "id": "H00_VERSION_INDETERMINACY",
+      "status": "NO_WAIVER_INFERRED"
+    },
+    {
+      "control": "Only approve scoped parser patch; never promote review to pass",
+      "evidence": "Scanner evaluates lexical depth without executing imported content; R007 7 nonsemantic files remain REVIEW",
+      "id": "SECURITY_BOUNDARY",
+      "status": "REVIEW_PRESERVED"
+    }
+  ],
+  "schema": "RIO_E04_R008_TRAINING/1",
+  "source_sha": "da61765487ecafb192411ff42cb00475e65fc260",
+  "stage": "OBSERVATION_COMPARISON_APPLICATION_EVALUATION"
+}
