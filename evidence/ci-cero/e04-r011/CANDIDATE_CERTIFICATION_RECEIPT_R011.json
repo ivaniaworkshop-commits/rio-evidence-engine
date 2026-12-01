@@ -1,0 +1,144 @@
+{
+  "schema": "CANDIDATE_CERTIFICATION_RECEIPT/E04-R011",
+  "classification": "UNSIGNED_HOLD_SCOPE_FORMAT_CHECKER_TESTED_NOT_CERTIFICATION",
+  "objective": "FIRST_AUTHORIZED_PUBLICATION",
+  "status": "HOLD",
+  "repository": "ivaniaworkshop-commits/rio-evidence-engine",
+  "repository_id": 1440005158,
+  "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+  "manifest_sha256": "96707afc30641d596a2aa8b80740200f827e6602c2c3e11012a265d6a2045b02",
+  "freeze_E03_R007_sha256": "78dfc2864cd49391a8000a4561d5d654b03dd86d1b68606951513742a37b03d8",
+  "E03_proposed_delta_sha256": "82d474cea28e180913406565ff2d319cc44268cde9b60e66c94d46816dd8c02b",
+  "policy_v3_sha256": "376f13f1c20f3dcccf1f6c69c9ea1d3ecdaefd1fd40664db1fd4fed364d5bb1f",
+  "R011_new_execution": {
+    "scope": "FORMAT_AWARE_7_EXACT_SOURCES_ONLY",
+    "source_branch": "rio/e04-r011-format-aware-runner-evidence-20261201",
+    "run_host": "VERCEL_SANDBOX",
+    "session_id": "sbx_5YSfCbsRdsgNL03qUtHPrjVofvNV",
+    "runtime": "Python 3.12.16; torch 2.15.0+cpu; AMD64; node22 sandbox",
+    "network_during_final_tests": "deny-all",
+    "checker_version": "RIO_E04_R011_FORMAT_AWARE/1.0",
+    "checker_source_sha256": "4f5a2128b9652ebe355cfc476a4f213e2d9496395284a1106ce5f3ebe36ecc5f",
+    "test_source_sha256": "57fa8b266e361e7f284291b10817f51bedba5d83eb069b4b174792829fd6c0af",
+    "checker_exit_code": 0,
+    "checker_files": 7,
+    "checker_passed": 7,
+    "report_sha256": "2c9455593facffb3dc892e76d9cc1b0d04a8da62d5189107146a937ea5ce3c98",
+    "checker_stdout_sha256": "656d1ea9c588adb85a5674c87f16b048780298bc883c2464e1e50c24109e2aa7",
+    "adversarial_tests_run": 44,
+    "adversarial_passed": 44,
+    "adversarial_failed": 0,
+    "adversarial_skipped": 0,
+    "adversarial_exit_code": 0,
+    "adversarial_log_sha256": "c356729bfaaff580a9f43786684d2fd17e91779c85886787852eb8c4bff3091e",
+    "new_case_method_reuse": "YES_TEXT_999_VALID_UNPINNED_DIAGNOSTIC_ONLY",
+    "candidate_git_dirty_after": false,
+    "source_head_verified": true,
+    "source_tree_verified": true
+  },
+  "prior_results_not_rerun": {
+    "R009_python311_312_314_strict_254_each": "HISTORICAL_ANTECEDENT_ONLY",
+    "manifest_198": "HISTORICAL_ANTECEDENT_ONLY",
+    "R009_H00_22": "HISTORICAL_ANTECEDENT_ONLY",
+    "R010_python310_alt_torch": "HISTORICAL_EXPERIMENTAL_ONLY"
+  },
+  "format_reconciliation": {
+    "R007_scanner_sha256": "e891dcb956da328ec6c4d1cbaaff78d576d1f835dd92abeb7fab40e9b3ef0b1a",
+    "prior_R007_status": "REVIEW",
+    "prior_R007_unresolved_count": 7,
+    "R011_companion_status": "PASS_7_OF_7_SCOPE_PINNED",
+    "normative_acceptance_signature": "NOT_OBSERVED",
+    "R007_unchanged": true,
+    "format_checker_not_semantic_independence": true
+  },
+  "runtime_scope": {
+    "core_python310_plus": "README_DECLARED",
+    "neural_optional": "MODEL_CARD",
+    "strict_torch_zero_skips": "WHEN_EXECUTED",
+    "python310_torch215_cp310": "NO_COMPATIBLE_WHEEL",
+    "python310_11_skips": "NOT_PASSED",
+    "python310_torch_matrix_obligation": "NOT_EXPLICITLY_NORMATIVE_IN_RETRIEVED_H00_V3",
+    "signed_owner_applicability": "PENDING",
+    "status": "RUNTIME_SCOPE_ADJUDICATION_PENDING"
+  },
+  "H08": {
+    "external_independent_holdout": "NOT_OBSERVED",
+    "E06_applicability_verdict": "NOT_RETRIEVED_FROM_QUERIED_GITHUB_BRANCHES",
+    "default": "HOLD",
+    "unilateral_waiver": false
+  },
+  "runner_identity": {
+    "r023_agent_scope": "NODE_CI_CERO_MCP_SERVICE_NOT_EVIDENCE_ENGINE_PYTHON_FORMAT_SUITE",
+    "r031_algorithm": "HMAC_SHA256_FOR_SIGNED_R023",
+    "r031_host_identity_attested": false,
+    "render_live_service_source_sha": "a308bc517af548d267a91de2ceebd1120b317367",
+    "neon_historical_signed_receipt_rows": 4,
+    "neon_exact_candidate_signed_receipt_rows": 0,
+    "registered_runner_signing_identity": null,
+    "runner_image_digest_attested": null,
+    "attestation_signature": null,
+    "status": "NOT_ACCREDITED"
+  },
+  "authority": {
+    "E03_executor_signature": null,
+    "E01_owner_authorization": null,
+    "E02_registrar_approval": null,
+    "authorized_delta_sha256": null,
+    "CI_CERO_certificate_signature": null,
+    "publication_allowed": false
+  },
+  "exact_residues": [
+    {
+      "gate": "R011_FORMAT_AWARE",
+      "state": "PASS_TECHNICAL_7_OF_7"
+    },
+    {
+      "gate": "R011_ADVERSARIAL",
+      "state": "PASS_44_OF_44"
+    },
+    {
+      "gate": "R007_SEVEN_REVIEW",
+      "state": "HOLD_NORMATIVE_ACCEPTANCE_NOT_SIGNED"
+    },
+    {
+      "gate": "RUNTIME_SCOPE_PY310_TORCH",
+      "state": "HOLD_SIGNED_APPLICABILITY_OR_E03_SUCCESSOR_REQUIRED"
+    },
+    {
+      "gate": "H08",
+      "state": "HOLD_INDEPENDENT_EVALUATOR_OR_E06_SIGNED_SCOPE_DECISION"
+    },
+    {
+      "gate": "RUNNER_CRYPTO_IDENTITY",
+      "state": "HOLD_R023_R031_NOT_TRANSFERABLE_WITHOUT_SCOPED_ADAPTER_AND_REGISTERED_KEY"
+    },
+    {
+      "gate": "E01_E02_OWNER_AUTHORITY",
+      "state": "HOLD_NO_OWNER_SIGNED_AUTHORIZED_DELTA"
+    }
+  ],
+  "evidence_persisted": {
+    "branch": "rio/e04-r011-format-aware-runner-evidence-20261201",
+    "artifacts": [
+      "evidence/ci-cero/e04-r011/FORMAT_AWARE_RUN_REPORT.json",
+      "evidence/ci-cero/e04-r011/FORMAT_AWARE_44_ADVERSARIAL.log",
+      "evidence/ci-cero/e04-r011/FORMAT_AWARE_RAW_STDOUT.log",
+      "tools/ci/r011_format_aware_checker.py",
+      "tests/test_r011_format_aware.py",
+      "evidence/ci-cero/e04-r011/RUNTIME_SCOPE_ADJUDICATION_PENDING.json",
+      "evidence/ci-cero/e04-r011/RUNNER_IDENTITY_BINDING_HOLD.json",
+      "evidence/ci-cero/e04-r011/R007_REVIEW_RECONCILIATION_PENDING.json",
+      "evidence/ci-cero/e04-r011/R011_TRAINING_AND_REUSE.md"
+    ],
+    "per_artifact_readback": "PASS",
+    "independent_remote_zip_reconstruction": "NOT_REQUESTED_R011",
+    "cryptographic_signature": null
+  },
+  "main_modified": false,
+  "candidate_modified": false,
+  "production_modified": false,
+  "github_actions_started": false,
+  "signed_positive_certificate_emitted": false,
+  "final_state": "FORMAT_AWARE_CHECKER_TESTED + RUNTIME_SCOPE_ADJUDICATION_PENDING + RUNNER_IDENTITY_NOT_ACCREDITED + CI_CERO_CERTIFICATION_HOLD"
+}
