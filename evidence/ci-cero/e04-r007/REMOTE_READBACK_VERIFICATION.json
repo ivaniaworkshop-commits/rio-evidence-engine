@@ -1,0 +1,68 @@
+{
+  "schema": "RIO_E04_R007_REMOTE_READBACK/1.0",
+  "candidate_repository": "ivaniaworkshop-commits/rio-evidence-engine",
+  "repository_id": "1440005158",
+  "candidate_sha": "da61765487ecafb192411ff42cb00475e65fc260",
+  "tree_sha": "95e6d558950d834b87239002e3d1c288a1eb36dd",
+  "base_sha": "e85b1e808081510a8267457c9b4aafeca064cb36",
+  "manifest_sha256": "4041d83e31c7ab609c51e48d50e165f2bb543f1e5ae94c985bd53a7860a2c2e1",
+  "policy_v3_sha256_directly_verified": "376f13f1c20f3dcccf1f6c69c9ea1d3ecdaefd1fd40664db1fd4fed364d5bb1f",
+  "delta_sha256_reported_unverified": "1dcad1b39e436560c72933f452402370fc3220e4331abe39b956cbed90c6f9db",
+  "source_archive": {
+    "format": "zip -> base64 with newline every 1400 characters",
+    "original_bytes": 66813,
+    "sha256": "e40c484832ad43ebff640bfb67e507c44f51365ffc3e1807e458161d1f3e9c55",
+    "number_of_files": 45,
+    "parts": [
+      {
+        "path": "E04_R007_PRIMARY_EVIDENCE.zip.b64.part01.txt",
+        "git_blob_sha1": "0d417bbc02c3025b9cf70a0c7c3a429434c65d14",
+        "git_readback": "PASS"
+      },
+      {
+        "path": "E04_R007_PRIMARY_EVIDENCE.zip.b64.part02.txt",
+        "git_blob_sha1": "f77aab5c69e789cf9040a40c1df149299b88a5d7",
+        "git_readback": "PASS"
+      },
+      {
+        "path": "E04_R007_PRIMARY_EVIDENCE.zip.b64.part03.txt",
+        "git_blob_sha1": "ecf835155202415639e895d719149799580f5d35",
+        "git_readback": "PASS"
+      },
+      {
+        "path": "E04_R007_PRIMARY_EVIDENCE.zip.b64.part04.txt",
+        "git_blob_sha1": "0a02ff9bd68e2529a6337703a04489fb8cc77f74",
+        "git_readback": "PASS"
+      }
+    ],
+    "reconstruct_command": "cat E04_R007_PRIMARY_EVIDENCE.zip.b64.part0{1,2,3,4}.txt | base64 -d > E04_R007_PRIMARY_EVIDENCE.zip",
+    "reconstruction_from_remote_bytes": "NOT_INDEPENDENTLY_EXECUTED",
+    "readback_method": "EXACT_GIT_BLOB_SHA1_MATCH_AGAINST_PREWRITE_SOURCE"
+  },
+  "receipt": {
+    "path": "CANDIDATE_CERTIFICATION_RECEIPT.json",
+    "sha256": "0fceec315318657b702b8af5b9834b845d738b43c58e05f3d5b8706721086b29",
+    "git_blob": "e6c6966f96fb21ea95930789781cc41d00fb18c5",
+    "remote_exact_content_readback": "PASS"
+  },
+  "training": {
+    "path": "TRAINING_PARSER_RUNTIME.json",
+    "sha256": "5efeec00a094840e2d919ff92b81a1e295844327c3d4a9f11b0de80942a93a12",
+    "git_blob": "d023ef32cc703c664f98d1e7650afe092d08e884",
+    "remote_exact_content_readback": "PASS"
+  },
+  "provenance": "Vercel Sandbox original session sbx_D0mXNzWsktQZ3iYJ5FwlMxFDVlof; GitHub connector cross-provider persistence",
+  "environment": "Python3.12.16 strict torch2.15.0+cpu, Python3.14.4 causal; network-deny-all during tests",
+  "e03_r003_freeze_receipt": "NOT_INDEPENDENTLY_RETRIEVED_OR_SIGNED",
+  "runner_cryptographic_identity": "NOT_ACCREDITED",
+  "ci_cero_certification": "HOLD",
+  "reasons": [
+    "FROZEN_CANDIDATE_FAILS_PYTHON314_REGRESSION",
+    "R007_SCANNER_REVIEW_7_WITH_BOUNDED_STATIC_AUDIT",
+    "FREEZE_RECEIPT_NOT_INDEPENDENTLY_VERIFIED",
+    "RUNNER_CRYPTOGRAPHIC_IDENTITY_MISSING",
+    "NO_SIGNED_CERTIFICATION_RECEIPT",
+    "EXTERNAL_H08_HOLDOUT_UNAVAILABLE"
+  ],
+  "rebase_no_main_no_production_no_actions": "RESPECTED_E04"
+}
