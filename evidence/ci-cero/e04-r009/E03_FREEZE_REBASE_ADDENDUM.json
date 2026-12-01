@@ -1,0 +1,46 @@
+{
+  "schema": "RIO_E04_R009_POST_RECEIPT_CONCURRENT_REBASE_ADDENDUM/1",
+  "classification": "CORRECTION_WITHOUT_ERASURE_E03_FREEZE_NOW_RETRIEVED",
+  "supersedes_only_fields_in_prior_receipt": [
+    "e03_r007_freeze.received",
+    "delta.canonical_proposed_delta_sha256"
+  ],
+  "original_receipt_preserved": "evidence/ci-cero/e04-r009/CANDIDATE_CERTIFICATION_RECEIPT.json",
+  "original_receipt_sha256": "b53d4c23bd1f70671bf24490490479d12a69f0d83c87eeb865efcb24204676f6",
+  "source": {
+    "repository": "ivaniaworkshop-commits/rio",
+    "branch": "rio/e03-r007-corrected-freeze-20261201",
+    "source_readback_commit": "af134d8f063040f2de41c81c62ff9053761510ab",
+    "freeze_path": "projects/rio-authority-distiller/r022/r007/CANDIDATE_FREEZE_RECEIPT_R007.json",
+    "freeze_git_blob": "f9ae01e81732e55c524c6b2e9c5125ff396d9aa3",
+    "freeze_sha256": "78dfc2864cd49391a8000a4561d5d654b03dd86d1b68606951513742a37b03d8",
+    "delta_path": "projects/rio-authority-distiller/r022/r007/PROPOSED_DELTA_R007.json",
+    "delta_git_blob": "c9c63ded3b244fd92f5d423166809011c14a752e",
+    "delta_sha256": "82d474cea28e180913406565ff2d319cc44268cde9b60e66c94d46816dd8c02b"
+  },
+  "verified": {
+    "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+    "manifest_sha256": "96707afc30641d596a2aa8b80740200f827e6602c2c3e11012a265d6a2045b02",
+    "source_hashes_recomputed": true,
+    "proposed_delta_5_entries_compared_to_git_blobs": true,
+    "delta_compact_ascii_canonical_hash_match": true
+  },
+  "authorization": {
+    "e03_executor_signature": null,
+    "authorized_delta_sha256": null,
+    "owner_webauthn_consent": null,
+    "registrar_admission_receipt": null,
+    "runner_signature": null,
+    "publication": "DENY"
+  },
+  "remaining_gates": [
+    "HOLD_PYTHON310_STRICT_TORCH_PIN_UNAVAILABLE",
+    "HOLD_SEVEN_R007_REVIEW",
+    "HOLD_H08_EXTERNAL_HOLDOUT",
+    "HOLD_E03_E01_E02_AUTHORITY_AND_SIGNATURE",
+    "HOLD_RUNNER_CRYPTO_IDENTITY"
+  ],
+  "CI_CERO_CERTIFICATION": "HOLD",
+  "e04_test_evidence_zip_sha256": "137bc7c1db4f610415fe1d542dea229627deb9e9cc5285108ec90a1bab5d24a1"
+}
