@@ -1,0 +1,23 @@
+{
+  "CI_CERO_CERTIFICATION": "HOLD",
+  "authorized_candidate_ref": "UNMODIFIED",
+  "base_candidate_sha": "da61765487ecafb192411ff42cb00475e65fc260",
+  "new_sha": "MUST_BE_COMPUTED_BY_E03_AFTER_APPLY_AND_COMMIT",
+  "patch_blob_r007": "f1887b1961c8fd0f79e778352ebe325498b5fc62",
+  "patch_sha256": "3ff88ba17f0b8f229b7682495f91070ee903315bcfd25e8d675861bb50cd0cd3",
+  "proposed_patch": "PROPOSED_PARSER_DEPTH_FIX_NOT_APPLIED.patch",
+  "r007_seven_review_findings": "UNRESOLVED",
+  "required_e03_actions": [
+    "Independent patch SHA verification",
+    "Apply solely to a new isolated branch based on frozen candidate",
+    "Update manifest inventory for changed file and recalculate proposed delta",
+    "Recalculate new tree and commit SHA",
+    "Generate and sign fresh freeze receipt",
+    "Re-run exact candidate CI Cero and identity/authority checks",
+    "Do not publish automatically"
+  ],
+  "schema": "RIO_E04_TO_E03_R008_HANDOFF/1",
+  "target": "E03",
+  "target_repo": "ivaniaworkshop-commits/rio-evidence-engine",
+  "technical_status": "PATCH_READY_FOR_REFREEZE"
+}
