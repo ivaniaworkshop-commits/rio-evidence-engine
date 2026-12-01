@@ -1,0 +1,86 @@
+{
+  "schema": "RIO_E04_R010_RUNNER_CRYPTO_BINDING_GATE/1",
+  "state": "HOLD_NO_REGISTERED_E04_RUNNER_IDENTITY",
+  "repo": "ivaniaworkshop-commits/rio-evidence-engine",
+  "repository_id": 1440005158,
+  "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "candidate_tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+  "r009_executed_environment": {
+    "provider": "Vercel Sandbox",
+    "session_id": "sbx_p4mofTknU8NVUi0ctV4bEN7DArns",
+    "sandbox_image_sha256": "ab5c366dfa74a8f0b32686114c4abaf24b5870ff6a1edb4ccb174eae85a556cd",
+    "R007_scanner_sha256": "e891dcb956da328ec6c4d1cbaaff78d576d1f835dd92abeb7fab40e9b3ef0b1a",
+    "router_sha256": "789f76107dba6cc05dfbaef3a6e145b684ef14aa9dc27288bc35ee21483cc689",
+    "status": "STOPPED_READBACK",
+    "composite_runner_software_sha": "NOT_ATTESTED",
+    "registered_key_id": null,
+    "signature": null
+  },
+  "r010_experimental_environment": {
+    "provider": "Vercel Sandbox",
+    "session_id": "sbx_yeSRKRxRerEs4GHKtLWnRXCoJM2x",
+    "test_only": "CPython3.10 torch==2.9.1+cpu alternate NOT candidate pin",
+    "status": "EXPERIMENTAL_NO_CERTIFICATION"
+  },
+  "render_staging": {
+    "service_id": "srv-dbutmjifngtc739q5rsg",
+    "deploy_id": "dep-dc1qqdss728c73d67hrg",
+    "deploy_sha": "a308bc517af548d267a91de2ceebd1120b317367",
+    "provider_status": "live",
+    "target_candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "identity_note": "Deployment SHA belongs to CI Cero host service code in repo rio; NOT candidate commit or proven R009 tests software identity"
+  },
+  "neon_readback": {
+    "table": "rio_ci_cero_r031.signed_r023_receipts",
+    "exact_candidate_head_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "count": 0,
+    "sql": "SELECT count(*) WHERE head_sha = exact_candidate_sha",
+    "cryptographically_accredited_signed_candidate_receipts": 0
+  },
+  "required_gate": {
+    "authority": "Independent E02 trust anchor and E01 owner scope authorization, not self-attested client key",
+    "registered_runner_public_key": "MISSING",
+    "key_origin_proof": "NOT_OBSERVED",
+    "fresh_challenge_nonce": "NOT_OBSERVED",
+    "revocation_status": "NOT_OBSERVED",
+    "signer_entitlement": "NOT_OBSERVED",
+    "provably_bound_executable_image": "NOT_OBSERVED",
+    "signed_exact_result_record": "NOT_OBSERVED",
+    "signed_external_readback": "NOT_OBSERVED",
+    "signature_domain": "RIO_CI_CERO_CANDIDATE_CERTIFICATION/1\\u0000",
+    "requested_attested_fields": [
+      "repository_full_name",
+      "repository_id",
+      "candidate_sha",
+      "tree_sha",
+      "manifest_sha256",
+      "proposed_delta_sha256",
+      "freeze_receipt_sha256",
+      "policy_sha256",
+      "runner_software_sha256",
+      "sandbox_image_digest",
+      "runtime_versions_and_dependency_pins",
+      "test_invocations_and_exit_codes",
+      "log_sha256_per_runtime",
+      "review_dispositions_and_approvals",
+      "H08_applicability_and_external_attestation",
+      "issued_at",
+      "expires_at",
+      "nonce",
+      "signer_key_id",
+      "registrar_generation",
+      "revocation_generation"
+    ]
+  },
+  "trust_requirements": [
+    "Sign using independently registered runner key; never embed private key in receipts",
+    "Proof of key possession is not enough: independent trusted key registry, owner scope and revocation must pass",
+    "Environment provider display status or a session ID is not a cryptographic signature",
+    "Runner host deploy SHA and candidate commit SHA represent distinct identities; do not reuse or equate",
+    "Fresh candidate execution and SHA-bound digest required; R008/R009 historical results cannot be called R010 signed execution",
+    "Do not sign/publish certificate until all required normative gates are PASS"
+  ],
+  "signature": null,
+  "certificate_status": "HOLD",
+  "unauthorized_publication": "DENY"
+}
