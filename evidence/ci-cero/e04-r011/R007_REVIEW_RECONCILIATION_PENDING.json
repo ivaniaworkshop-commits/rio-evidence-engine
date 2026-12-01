@@ -1,0 +1,104 @@
+{
+  "schema": "RIO_E04_R011_R007_REVIEW_RECONCILIATION/1",
+  "classification": "PROPOSED_SIGNED_ADJUDICATION_PROTOCOL_NOT_GRANTED",
+  "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+  "R007": {
+    "scanner_sha256": "e891dcb956da328ec6c4d1cbaaff78d576d1f835dd92abeb7fab40e9b3ef0b1a",
+    "source": "R009 historical scanner report preserved; no rerun R011",
+    "status": "REVIEW",
+    "review_count": 7,
+    "report_content_replaced": false,
+    "format_suffix_coverage": ".pt and .jsonl excluded"
+  },
+  "R011": {
+    "checker_path": "tools/ci/r011_format_aware_checker.py",
+    "checker_source_sha256": "4f5a2128b9652ebe355cfc476a4f213e2d9496395284a1106ce5f3ebe36ecc5f",
+    "checker_version": "RIO_E04_R011_FORMAT_AWARE/1.0",
+    "test_source_sha256": "57fa8b266e361e7f284291b10817f51bedba5d83eb069b4b174792829fd6c0af",
+    "format_report_sha256": "2c9455593facffb3dc892e76d9cc1b0d04a8da62d5189107146a937ea5ce3c98",
+    "adversarial_log_sha256": "c356729bfaaff580a9f43786684d2fd17e91779c85886787852eb8c4bff3091e",
+    "passed_files": 7,
+    "adversarial_tests_passed": 44,
+    "readback": "PASS_GITHUB_FILES",
+    "scope": "FILE_FORMAT_AND_PROJECT_DATA_CONTRACT_REVIEW_NOT_E2E_EXTERNAL_SEMANTIC_CORRECTNESS"
+  },
+  "review_items": [
+    {
+      "path": "evaluation/semantic_fixture.jsonl",
+      "r007_code": "UNSCANNED_BINARY_OR_UNKNOWN_TYPE",
+      "r007_state": "REVIEW",
+      "r011_format_scope_check": "PASS",
+      "r011_signed_exception": null,
+      "external_independence_proved": false,
+      "normative_clearance": "PENDING_OWNER_APPROVAL"
+    },
+    {
+      "path": "model/byte_gru.pt",
+      "r007_code": "UNSCANNED_BINARY_OR_UNKNOWN_TYPE",
+      "r007_state": "REVIEW",
+      "r011_format_scope_check": "PASS",
+      "r011_signed_exception": null,
+      "external_independence_proved": false,
+      "normative_clearance": "PENDING_OWNER_APPROVAL"
+    },
+    {
+      "path": "model/extraction_gru.pt",
+      "r007_code": "UNSCANNED_BINARY_OR_UNKNOWN_TYPE",
+      "r007_state": "REVIEW",
+      "r011_format_scope_check": "PASS",
+      "r011_signed_exception": null,
+      "external_independence_proved": false,
+      "normative_clearance": "PENDING_OWNER_APPROVAL"
+    },
+    {
+      "path": "model/weighted_extraction_gru.pt",
+      "r007_code": "UNSCANNED_BINARY_OR_UNKNOWN_TYPE",
+      "r007_state": "REVIEW",
+      "r011_format_scope_check": "PASS",
+      "r011_signed_exception": null,
+      "external_independence_proved": false,
+      "normative_clearance": "PENDING_OWNER_APPROVAL"
+    },
+    {
+      "path": "training/answer_matrix.jsonl",
+      "r007_code": "UNSCANNED_BINARY_OR_UNKNOWN_TYPE",
+      "r007_state": "REVIEW",
+      "r011_format_scope_check": "PASS",
+      "r011_signed_exception": null,
+      "external_independence_proved": false,
+      "normative_clearance": "PENDING_OWNER_APPROVAL"
+    },
+    {
+      "path": "training/extraction_dev.jsonl",
+      "r007_code": "UNSCANNED_BINARY_OR_UNKNOWN_TYPE",
+      "r007_state": "REVIEW",
+      "r011_format_scope_check": "PASS",
+      "r011_signed_exception": null,
+      "external_independence_proved": false,
+      "normative_clearance": "PENDING_OWNER_APPROVAL"
+    },
+    {
+      "path": "training/extraction_train.jsonl",
+      "r007_code": "UNSCANNED_BINARY_OR_UNKNOWN_TYPE",
+      "r007_state": "REVIEW",
+      "r011_format_scope_check": "PASS",
+      "r011_signed_exception": null,
+      "external_independence_proved": false,
+      "normative_clearance": "PENDING_OWNER_APPROVAL"
+    }
+  ],
+  "normative_conditions": [
+    "Check exact seven paths/bytes SHA-256 from candidate/manifest",
+    "Check exact source version/hash of bounded format-aware checker",
+    "Require signed policy decision that scoped companion satisfies the seven R007 limitations without rewriting original report",
+    "Record specific residual risks: torch weights_only is restricted not a general sandbox; project-authored data schema/references are not independent generalization",
+    "Check runner's independently registered identity and valid signature binding exact SHA/manifest/logs/env/nonce",
+    "Independent readback and revocation check",
+    "If no signer/policy acceptance preserve seven REVIEW, never promote by inference"
+  ],
+  "proposed_authority_statement": "ONCE_E01_E02_SIGNED: 'R007 remains REVIEW 7; scoped format-aware companion PASS 7 can satisfy explicitly adjudicated format-coverage requirement for SHA 9ef..., without changing scanner result.'",
+  "owner_signature": null,
+  "ci_cero_certificate": null,
+  "state": "REVIEW_7_UNRESOLVED_PENDING_AUTHORITY"
+}
