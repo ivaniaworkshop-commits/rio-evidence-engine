@@ -1,0 +1,125 @@
+{
+  "files": [
+    {
+      "bytes": 1311,
+      "path": "original.patch",
+      "sha256": "3ff88ba17f0b8f229b7682495f91070ee903315bcfd25e8d675861bb50cd0cd3"
+    },
+    {
+      "bytes": 6900,
+      "path": "parser_hardening_tests.py",
+      "sha256": "0ce8e71638e9cd878021a0410f12f7e48afbe93e78b97609a4eec505568366ae"
+    },
+    {
+      "bytes": 1899,
+      "path": "differential_corpus.py",
+      "sha256": "1b990a61c5123725889820ea1c16f2bfe2429503f7cd9da4d2d097058a2755ca"
+    },
+    {
+      "bytes": 5248,
+      "path": "receipt.json",
+      "sha256": "50a3bf9cc995b1733fe2a5cc2b65f3dd05e441793d505db3c1e767904143d8af"
+    },
+    {
+      "bytes": 1990,
+      "path": "training.json",
+      "sha256": "a72d1123bedaa0f7e5ab7fea02174a7a497a4bd69bb349e39486a7a4bd4bd9ec"
+    },
+    {
+      "bytes": 1073,
+      "path": "handoff.json",
+      "sha256": "742e1f13c256672dd7b05cb819b4c4f262e0147ffc0e8c4551e8265068b39802"
+    },
+    {
+      "bytes": 341,
+      "path": "evidence/differential_invariance_summary.json",
+      "sha256": "1bbfe638536977e586689546ad1436254c821f62c551c8facac16b0252660ce8"
+    },
+    {
+      "bytes": 177,
+      "path": "evidence/depth_complexity.json",
+      "sha256": "c9c11018d319b20938ebd7a6d166552117d9bb428156a9733beb70f4e312afc9"
+    },
+    {
+      "bytes": 1727,
+      "path": "logs/patched_312_adversarial.log",
+      "sha256": "d4b1b0ec6e317789e939eee2eecbfa1cfc930a3da0eca174b297dc0a27514c16"
+    },
+    {
+      "bytes": 1727,
+      "path": "logs/patched_314_adversarial.log",
+      "sha256": "22ef27a08b59fcdcf0b03bae8df5dec97244bc27dc16047961c2ae7ec40678b7"
+    },
+    {
+      "bytes": 2449,
+      "path": "logs/base_312_adversarial.log",
+      "sha256": "f4a1a4e4af0b5d627086f8879ac7dd11d5cbdf96cab88c363ab5af71f772bece"
+    },
+    {
+      "bytes": 3372,
+      "path": "logs/base_314_adversarial.log",
+      "sha256": "89b78af1ced7176aa38d4b18ca96a7beeb453d9a7e76f611e0f75b7a7448e0f4"
+    },
+    {
+      "bytes": 2449,
+      "path": "logs/candidate_312_adversarial.log",
+      "sha256": "be8bfa49ac3877edc2e66f25302e1c19e05691fff1993d74aa625745718f5342"
+    },
+    {
+      "bytes": 3372,
+      "path": "logs/candidate_314_adversarial.log",
+      "sha256": "95c43d578abfa9124ceb139abe55fcb4b25c1099193ad617e9d3502b13709f9e"
+    },
+    {
+      "bytes": 3175,
+      "path": "logs/mutant_312_adversarial.log",
+      "sha256": "a709bede69ded7b462e8764e4aeaf1272b00d9f9c466be052c312b82e3602c4e"
+    },
+    {
+      "bytes": 3373,
+      "path": "logs/mutant_314_adversarial.log",
+      "sha256": "49ac4eb07d6aa368a8cf293393bd79135661e182e88214605b7bd008114c5f1f"
+    },
+    {
+      "bytes": 33455,
+      "path": "logs/patched_strict_312.log",
+      "sha256": "7387829ff10cd26107287cfcbed41c1998de1fed04a8228969dbe7b49d8f10c6"
+    },
+    {
+      "bytes": 33455,
+      "path": "logs/patched_strict_314.log",
+      "sha256": "5fa9995dd45e2c88cd352f262d9a379846079d87cfc3f9edc90f80d9a5c5c165"
+    },
+    {
+      "bytes": 125,
+      "path": "logs/differential_base_312.stdout",
+      "sha256": "5283541aeada872b3cdf34fc191f7acae8c5948cfc56ae075041674a3fd0623f"
+    },
+    {
+      "bytes": 124,
+      "path": "logs/differential_base_314.stdout",
+      "sha256": "d60d6d6eeec1b6dceead3aadf5c1405059b6a36b7d4f0f885952b1df087b849b"
+    },
+    {
+      "bytes": 125,
+      "path": "logs/differential_candidate_312.stdout",
+      "sha256": "5283541aeada872b3cdf34fc191f7acae8c5948cfc56ae075041674a3fd0623f"
+    },
+    {
+      "bytes": 124,
+      "path": "logs/differential_candidate_314.stdout",
+      "sha256": "d60d6d6eeec1b6dceead3aadf5c1405059b6a36b7d4f0f885952b1df087b849b"
+    },
+    {
+      "bytes": 125,
+      "path": "logs/differential_patched_312.stdout",
+      "sha256": "5283541aeada872b3cdf34fc191f7acae8c5948cfc56ae075041674a3fd0623f"
+    },
+    {
+      "bytes": 124,
+      "path": "logs/differential_patched_314.stdout",
+      "sha256": "d60d6d6eeec1b6dceead3aadf5c1405059b6a36b7d4f0f885952b1df087b849b"
+    }
+  ],
+  "schema": "RIO_E04_R008_INTERNAL_BUNDLE_MANIFEST/1"
+}
