@@ -1,0 +1,88 @@
+{
+  "schema": "RIO_E04_R010_H08_EXTERNAL_EVALUATOR_PROTOCOL/1",
+  "status": "PREPARED_NOT_EXECUTED",
+  "candidate_repo": "ivaniaworkshop-commits/rio-evidence-engine",
+  "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+  "source_policy": "evaluation/H08_INDEPENDENT_GATE_R001.md",
+  "source_validator": "rio_evidence/independent_gate.py",
+  "independent_evaluator": {
+    "organization": "UNRESOLVED",
+    "individual": "UNRESOLVED",
+    "externally_pinned_public_key": "UNREGISTERED",
+    "verification_service": "NOT_OBSERVED",
+    "second_chatgpt_conversation_is_independent": false,
+    "owner_or_project_authored_cases_as_external": false
+  },
+  "baseline": {
+    "expected": "H09 extended_graph baseline",
+    "commit_sha": "UNRESOLVED_NOT_FROZEN_BY_EXTERNAL_EVALUATOR",
+    "note": "current independent_gate.py labels baseline engine CURRENT_H09_WORKTREE_UNPINNED"
+  },
+  "prerequisites": [
+    {
+      "id": "H08-1",
+      "requirement": "External evaluator identity/key independently registered; revocation checked",
+      "status": "HOLD"
+    },
+    {
+      "id": "H08-2",
+      "requirement": "Freeze both baseline and candidate sha, exact executable interfaces, before evaluator receives/labels hidden set",
+      "status": "HOLD"
+    },
+    {
+      "id": "H08-3",
+      "requirement": "Evaluator controls hidden input storage and labels; prevent leakage into prompts, dev, training or public repo",
+      "status": "HOLD"
+    },
+    {
+      "id": "H08-4",
+      "requirement": "At least 30 supported and 10 negative/ambiguous cases over >=5 source/wording clusters; independently verified origin",
+      "status": "HOLD"
+    },
+    {
+      "id": "H08-5",
+      "requirement": "Authenticated execution of pinned baseline and candidate on same cases with raw output, environment, wall time and logs",
+      "status": "HOLD"
+    },
+    {
+      "id": "H08-6",
+      "requirement": "Exact graph nodes/durations/edges; grade abstentions; >=5 net exact additional, paired p<=0.05, no abstention regression and latency budget",
+      "status": "HOLD"
+    },
+    {
+      "id": "H08-7",
+      "requirement": "Signed independent adjudication includes costs, independence/selection limits, accepted version and source noncontamination audit",
+      "status": "HOLD"
+    }
+  ],
+  "existing_validator_limitations": {
+    "validation_only": true,
+    "authenticates_evaluator": false,
+    "authenticates_candidate_execution": false,
+    "authenticates_latency": false,
+    "detects_only_exact_text_overlap": true,
+    "can_promote": false,
+    "only_provisional_technical_screen": true
+  },
+  "scope_mismatch": {
+    "candidate_diff_to_parent": [
+      "rio_evidence/core.py",
+      "MANIFEST.json"
+    ],
+    "changed_semantic_extractor": false,
+    "inference": "H08 measures incremental English-to-graph capability; R007 depth guard does not modify this capability. Requiring a semantic gain to publish a parser security patch may be a category error.",
+    "normative_gate_applicability": "UNRESOLVED_REQUIRES_E01_E02_SIGNED_SCOPE_DECISION",
+    "automatic_not_applicable": "DENY",
+    "default": "HOLD"
+  },
+  "prohibited": [
+    "Synthetic examples presented as independent",
+    "Second conversation presented as independent evaluator",
+    "Self-declared evaluator.source_type accepted as independent",
+    "Promoting on code0 of expected-HOLD guard",
+    "Publicly uploading sealed hidden cases"
+  ],
+  "next_action": "External evaluator invitation/contract with signed acceptance; or authority-signed scope decision preserving H08 open as separate research gate",
+  "result": "BLOCKED_NO_EXTERNAL_HOLDOUT"
+}
