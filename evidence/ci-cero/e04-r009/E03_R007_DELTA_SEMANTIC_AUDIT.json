@@ -1,0 +1,21 @@
+{
+  "authorized_delta_sha256": "NOT_OBSERVED",
+  "base_sha": "e85b1e808081510a8267457c9b4aafeca064cb36",
+  "canonical_serialization": "EXACT_SORTED_COMPACT_ASCII",
+  "changed_files": [
+    "AGENTS.md",
+    "MANIFEST.json",
+    "rio_evidence/core.py",
+    "scripts/prepare_staged_manifest.py",
+    "tests/test_prepare_staged_manifest.py"
+  ],
+  "changed_files_count": 5,
+  "each_before_after_git_blob": "PASS",
+  "freeze_candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "freeze_tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+  "git_diff_scope": "PASS",
+  "proposed_delta_sha256": "82d474cea28e180913406565ff2d319cc44268cde9b60e66c94d46816dd8c02b",
+  "runner_signature": null,
+  "schema": "RIO_E04_R009_E03_DELTA_INDEPENDENT_CHECK/1",
+  "status": "PROPOSED_DELTA_VERIFIED_NOT_AUTHORIZED"
+}
