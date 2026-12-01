@@ -1,0 +1,138 @@
+{
+  "CI_CERO_CERTIFICATION": "HOLD",
+  "adversarial_suites": {
+    "312": {
+      "exit_code": 0,
+      "log_sha256": "d4b1b0ec6e317789e939eee2eecbfa1cfc930a3da0eca174b297dc0a27514c16",
+      "seeded_fuzz_string_cases": 300,
+      "test_methods": 17
+    },
+    "314": {
+      "exit_code": 0,
+      "log_sha256": "22ef27a08b59fcdcf0b03bae8df5dec97244bc27dc16047961c2ae7ec40678b7",
+      "seeded_fuzz_string_cases": 300,
+      "test_methods": 17
+    }
+  },
+  "boundaries": {
+    "10000": "NESTING_TOO_DEEP",
+    "511": "ROW_NOT_OBJECT",
+    "512": "ROW_NOT_OBJECT",
+    "513": "NESTING_TOO_DEEP",
+    "limit": 512,
+    "normative_max_depth": "PROJECT_POLICY_NOT_FOUND_PROPOSED_IMPLEMENTATION_THRESHOLD"
+  },
+  "candidate_repo": "ivaniaworkshop-commits/rio-evidence-engine",
+  "candidate_repo_id": 1440005158,
+  "causal_and_mutation": {
+    "base_and_candidate_original_fail_depth513_312": true,
+    "base_and_candidate_original_fail_depth513_and_10000_314": true,
+    "base_vs_candidate_non_depth_differences_each": 0,
+    "candidate_vs_patch_non_depth_differences_each": 0,
+    "corpus_digest_312": "120b0002ccaeb775ceeabebe63424ee21c71948f7f540d13e0c70980c8c48a68",
+    "corpus_digest_314": "87c176816910fdc291af142e6a19aa558f2ee836e3f161baccf61700d1e1d4e6",
+    "mutant_change": "if depth > limit -> if depth >= limit",
+    "mutation_not_in_approved_patch": true,
+    "mutation_rejected_both_versions": true,
+    "non_depth_cases_per_version": 1120,
+    "preexisting_source_equal": true,
+    "total_paired_non_depth_comparisons": 2240
+  },
+  "ci_cero_r007": {
+    "review_not_promoted": true,
+    "seven_review_findings": "PRESERVED",
+    "static_audit_not_semantic_equivalence": true
+  },
+  "complexity_benchmark": {
+    "performance_not_hard_real_time_guarantee": true,
+    "samples": [
+      {
+        "median_ms": 2.598,
+        "size_bytes": 87375
+      },
+      {
+        "median_ms": 9.797,
+        "size_bytes": 349527
+      },
+      {
+        "median_ms": 49.55,
+        "size_bytes": 1398099
+      }
+    ],
+    "scanner_extra_memory": "O(1) state",
+    "scanner_theoretical_time": "O(N) per line; one linear character scan",
+    "whole_reader_memory": "O(input_bytes) due to preexisting read_bytes()"
+  },
+  "created_at_utc_sandbox_clock": "2026-12-01T05:11:38.680387+00:00",
+  "e04_r007_reconstruction": {
+    "addendum_zip_sha256": "58d0dab3f31b273a2d28a145a8fe3fa24a870e1d7c872de9c3abf86df4ceb35d",
+    "from_github_parts": true,
+    "primary_manifest_entries_verified": 44,
+    "primary_zip_sha256": "e40c484832ad43ebff640bfb67e507c44f51365ffc3e1807e458161d1f3e9c55",
+    "strict_logs_sha256_verified": 3,
+    "zip_total_entries": 45
+  },
+  "epistemic_status": "EXECUTED_VERIFIED_UNSIGNED",
+  "external_hold": {
+    "crypto_runner_signature": "NOT_ACCREDITED",
+    "e03_freeze_signature": "NOT_ACCREDITED",
+    "h08_independent_holdout": "BLOCKED"
+  },
+  "frozen_base_sha": "e85b1e808081510a8267457c9b4aafeca064cb36",
+  "frozen_candidate_sha": "da61765487ecafb192411ff42cb00475e65fc260",
+  "frozen_manifest_sha256": "4041d83e31c7ab609c51e48d50e165f2bb543f1e5ae94c985bd53a7860a2c2e1",
+  "frozen_tree_sha": "95e6d558950d834b87239002e3d1c288a1eb36dd",
+  "github_actions_started": false,
+  "json_error_preservation": {
+    "duplicate_keys": "PRESERVED_ON_TESTED_CASES",
+    "invalid_metadata": "PRESERVED_ON_TESTED_CASES",
+    "invalid_syntax": "PRESERVED_ON_TESTED_CASES",
+    "known_out_of_scope": "Raw U+2028/U+2029 handling by existing splitlines; preexisting UTF-8 error propagation and whole-file memory budget not fixed",
+    "unicode_and_escaped_strings": "PRESERVED_ON_TESTED_CASES",
+    "valid_journal_and_tamper": "PRESERVED_ON_TESTED_CASES"
+  },
+  "main_modified": false,
+  "new_commit_sha": "NOT_CREATED",
+  "original_patch_changed_lines": 23,
+  "original_patch_sha256": "3ff88ba17f0b8f229b7682495f91070ee903315bcfd25e8d675861bb50cd0cd3",
+  "original_patch_size_bytes": 1311,
+  "owner_authorization_status": "NOT_REQUESTED_FROM_E04",
+  "patch_was_applied_to_frozen_commit": false,
+  "patched_file": "rio_evidence/core.py",
+  "production_modified": false,
+  "runner": {
+    "dependency": "torch==2.15.0+cpu",
+    "network_policy_during_tests": "deny-all",
+    "provider": "VERCEL_SANDBOX",
+    "remote_cryptographic_identity": "NOT_ACCREDITED",
+    "session": "sbx_YXiTgtJxhESxiITOs5Chgcp0aWSH"
+  },
+  "runtime_policy": {
+    "ci_cero_v3": "No Python-version exception; requires deterministic local regressions and evidence",
+    "h00_workflow": "python3 unpinned on ubuntu-24.04; no explicit 3.12-only waiver",
+    "project_readme": "Python 3.10+ syntax; historical verification Python 3.12.14",
+    "python_310_or_311_tested": false,
+    "tested_versions": [
+      "3.12.16",
+      "3.14.4"
+    ]
+  },
+  "schema": "RIO_E04_R008_PATCH_READY_FOR_REFREEZE_RECEIPT/1",
+  "strict_suites": {
+    "312": {
+      "exit_code": 0,
+      "failed": 0,
+      "log_sha256": "7387829ff10cd26107287cfcbed41c1998de1fed04a8228969dbe7b49d8f10c6",
+      "skipped": 0,
+      "tests": 254
+    },
+    "314": {
+      "exit_code": 0,
+      "failed": 0,
+      "log_sha256": "5fa9995dd45e2c88cd352f262d9a379846079d87cfc3f9edc90f80d9a5c5c165",
+      "skipped": 0,
+      "tests": 254
+    }
+  },
+  "technical_patch_status": "PATCH_READY_FOR_REFREEZE"
+}
