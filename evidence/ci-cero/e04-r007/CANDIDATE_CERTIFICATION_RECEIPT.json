@@ -1,0 +1,82 @@
+{
+  "CI_CERO_CERTIFICATION": "HOLD",
+  "base_sha": "e85b1e808081510a8267457c9b4aafeca064cb36",
+  "candidate_sha": "da61765487ecafb192411ff42cb00475e65fc260",
+  "candidate_tree_sha": "95e6d558950d834b87239002e3d1c288a1eb36dd",
+  "causal_matrix": {
+    "base_312": {
+      "exit_code": 2,
+      "reason": "journal JSON nesting too deep"
+    },
+    "base_314": {
+      "exit_code": 2,
+      "reason": "journal row must be an object"
+    },
+    "candidate_312": {
+      "exit_code": 2,
+      "reason": "journal JSON nesting too deep"
+    },
+    "candidate_314": {
+      "exit_code": 2,
+      "reason": "journal row must be an object"
+    }
+  },
+  "ci_cero_r007": {
+    "certification": "HOLD",
+    "review_findings": 7,
+    "scanner_result": "REVIEW"
+  },
+  "core_sources_blobs_equal_base_candidate": true,
+  "current_runner": {
+    "network_policy_at_test": "deny-all",
+    "provider": "VERCEL_SANDBOX",
+    "python_312": "3.12.16",
+    "python_314": "3.14.4",
+    "runner_cryptographic_identity": "NOT_ACCREDITED",
+    "session_id": "sbx_D0mXNzWsktQZ3iYJ5FwlMxFDVlof",
+    "torch_cpu": "2.15.0+cpu"
+  },
+  "delta_sha256_user_reported": "1dcad1b39e436560c72933f452402370fc3220e4331abe39b956cbed90c6f9db",
+  "e03_r003_freeze_primary_receipt": "NOT_INDEPENDENTLY_RETRIEVED",
+  "external_signature": null,
+  "generated_at_utc_sandbox_clock": "2026-12-01T04:44:28.781293+00:00",
+  "h00": {
+    "14_additional_commands_exit0": true,
+    "9_remaining_commands_exit0": true,
+    "github_actions_started": false,
+    "h08_external_holdout": "BLOCKED_AS_EXPECTED"
+  },
+  "main_modified": false,
+  "manifest_sha256": "4041d83e31c7ab609c51e48d50e165f2bb543f1e5ae94c985bd53a7860a2c2e1",
+  "patched_worktree": {
+    "different_source_tree": true,
+    "exit_codes": [
+      0,
+      0
+    ],
+    "new_commit_sha": "NOT_COMMITTED_REFREEZE_REQUIRED",
+    "patch_sha256": "3ff88ba17f0b8f229b7682495f91070ee903315bcfd25e8d675861bb50cd0cd3",
+    "regressions_312": 16,
+    "regressions_314": 16
+  },
+  "policy_sha256_user_reported": "376f13f1c20f3dcccf1f6c69c9ea1d3ecdaefd1fd40664db1fd4fed364d5bb1f",
+  "previous_runner_software_sha": "a308bc517af548d267a91de2ceebd1120b317367",
+  "production_modified": false,
+  "repository": "ivaniaworkshop-commits/rio-evidence-engine",
+  "repository_id": "1440005158",
+  "schema": "CANDIDATE_CERTIFICATION_RECEIPT/E04-R007",
+  "seven_artifacts_static_audit": "PASS_BOUNDED_NOT_R007_PASS",
+  "side_effect": {
+    "file": "model/NETWORK_VALUE_RESULT.json",
+    "local_diff_preserved": true,
+    "restored_to_frozen_sha": true
+  },
+  "signed_runner_receipt": "NOT_AVAILABLE",
+  "strict_312": {
+    "exit_code": 0,
+    "failed": 0,
+    "skipped": 0,
+    "stdout_stderr_sha256": "82aed9dd49a01ac7450a564d576411b21f95368ceceaee526b14a079f531f6f3",
+    "tests": 254
+  }
+}
