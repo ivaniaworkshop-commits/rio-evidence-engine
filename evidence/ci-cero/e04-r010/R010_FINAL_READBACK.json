@@ -1,0 +1,79 @@
+{
+  "schema": "RIO_E04_R010_FINAL_READBACK/1",
+  "objective": "FIRST_AUTHORIZED_PUBLICATION",
+  "status": "GITHUB_READBACK_OF_UNSIGNED_HOLD_EVIDENCE_PASS_NOT_RUNNER_CRYPTO_SIGNATURE",
+  "source_branch": "rio/e04-r010-final-gate-resolution-20261201",
+  "observed_evidence_commit_prior_to_this_receipt": "36bb9a80b4d7ede0aa464e360a34bfd32bf331fe",
+  "candidate_branch": "rio/e03-r007-candidate-parser-20261201",
+  "candidate_branch_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "main_sha": "e85b1e808081510a8267457c9b4aafeca064cb36",
+  "checks": {
+    "candidate_unchanged": true,
+    "main_unchanged_relative_to_R009": true,
+    "certification": "HOLD",
+    "signed_certificate": false,
+    "github_actions_not_started_by_e04": true,
+    "product_changes": false,
+    "remote_log_gzip_reconstructed_by_vercel": true,
+    "experimental_log_raw_sha256": "17bee9988be2182a71edd7e9b20a03d40200d67c5ff398404223cbdf703c5c31",
+    "experimental_sandbox_status": "STOPPED",
+    "session_id": "sbx_yeSRKRxRerEs4GHKtLWnRXCoJM2x",
+    "experiment_has_no_authoritative_runtime_pin_update": true
+  },
+  "github_file_readback_blobs": [
+    {
+      "path": "evidence/ci-cero/e04-r010/R010_PY310_EXPERIMENTAL_RESOLUTION.json",
+      "git_blob_sha": "1022f678b11c11423fc1a72c01628c3e2f14f64c",
+      "byte_readback": "PASS"
+    },
+    {
+      "path": "evidence/ci-cero/e04-r010/PY310_TORCH291_STRICT_LOG.gz.b64",
+      "git_blob_sha": "31673ac99e03842dd053fd322bc6165d0417bccb",
+      "byte_readback": "PASS"
+    },
+    {
+      "path": "evidence/ci-cero/e04-r010/R010_SEVEN_REVIEW_ADJUDICATION.json",
+      "git_blob_sha": "07c830d8d7efb3ec6e42e6c9d47f226da790f605",
+      "byte_readback": "PASS"
+    },
+    {
+      "path": "evidence/ci-cero/e04-r010/R010_NORMATIVE_RUNTIME_MATRIX.json",
+      "git_blob_sha": "082c9402765d8c301eba85fa43ba4e608f0a4c7b",
+      "byte_readback": "PASS"
+    },
+    {
+      "path": "evidence/ci-cero/e04-r010/R010_H08_INDEPENDENT_EVALUATOR_PROTOCOL.json",
+      "git_blob_sha": "3e50c1ec43dfc416b0f2a3ba481cecdb97ad93c8",
+      "byte_readback": "PASS"
+    },
+    {
+      "path": "evidence/ci-cero/e04-r010/R010_RUNNER_CRYPTO_BINDING_GATE.json",
+      "git_blob_sha": "32af17c58ae98ca03e4ae1d5df039ee5a0b7870b",
+      "byte_readback": "PASS"
+    },
+    {
+      "path": "evidence/ci-cero/e04-r010/R010_RUNTIME_WHEEL_TRAINING.md",
+      "git_blob_sha": "1ff2a73c6345d5d582bd9e2a4e303471af83bcb6",
+      "byte_readback": "PASS"
+    },
+    {
+      "path": "evidence/ci-cero/e04-r010/R010_NONAPPLIED_DELTA_PROPOSAL.json",
+      "git_blob_sha": "2f6fc0541b924bcfcc1c469f55470b750ecdc9d6",
+      "byte_readback": "PASS"
+    },
+    {
+      "path": "evidence/ci-cero/e04-r010/CANDIDATE_CERTIFICATION_RECEIPT_R010.json",
+      "git_blob_sha": "9da529acaf5e1b4d8ef0bf1d8613ac72b13b61ec",
+      "byte_readback": "PASS"
+    }
+  ],
+  "signature": null,
+  "blocked_gates": [
+    "PY310_PINNED_TORCH_FULL_STRICT_NOT_PASSED_SCOPE_DECISION_PENDING",
+    "SEVEN_R007_REVIEW_NORMATIVE_ACCEPTANCE_MISSING",
+    "H08_EXTERNAL_EVALUATOR_OR_SIGNED_APPLICABILITY_MISSING",
+    "E04_RUNNER_CRYPTO_IDENTITY_MISSING",
+    "E01_E02_OWNER_SIGNATURE_AND_AUTHORIZED_DELTA_MISSING"
+  ],
+  "result": "PERSISTED_AND_READBACK_HOLD_NOT_CERTIFIED"
+}
