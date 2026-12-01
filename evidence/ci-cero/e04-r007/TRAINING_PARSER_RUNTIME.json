@@ -1,0 +1,42 @@
+{
+  "candidate_sha": "da61765487ecafb192411ff42cb00475e65fc260",
+  "confidence": "VERIFIED_LOCALLY_WHERE_LOGS_OBSERVED",
+  "learned_rules": [
+    {
+      "canonical_candidate_modified": false,
+      "cause": "implicit recursion-depth assumption in read_events; same source blob on base/candidate",
+      "id": "PARSER_RUNTIME_DEPENDENCE",
+      "method": "deterministic lexical depth guard outside json.loads",
+      "observation": "Python 3.12.16 json.loads 10000 arrays raises RecursionError, Python 3.14.4 accepts 10000 nested arrays",
+      "tested": "16 regression tests passed separately on patched worktree for each Python version; boundaries 512 allowed and 513 denied; 10000 escaped bracket characters in JSON string not counted"
+    },
+    {
+      "id": "OPTIONAL_DEPENDENCY_STRICT",
+      "method": "isolated dependency installation, revoke network, run strict tests, preserve stdout and stderr",
+      "observation": "torch==2.15.0+cpu installed in isolated Python 3.12 venv; 254/254 strict tests without skips"
+    },
+    {
+      "guard": "recheck git status after each executable gate and isolate any script with write side-effects",
+      "id": "H00_SIDE_EFFECT",
+      "observation": "evaluate_network_value.py modified tracked result output in sandbox; diff preserved, file restored from frozen SHA, manifest readback 198 PASS"
+    },
+    {
+      "id": "STATIC_ARTIFACT_AUDIT",
+      "limitation": "no semantically complete attestation, R007 retains REVIEW",
+      "observation": "three .pt ZIP/Pickle opcode static inspections and four JSONL syntactic scans; bytes matched manifest; no content was unpickled for audit"
+    },
+    {
+      "id": "AVAILABILITY_NOT_EXECUTION",
+      "limitation": "synthetic enforcement local only; not installed into production or live runner",
+      "observation": "8 synthetic controls passed: HTTP200, history, stale SHA, swapped repo/tree, unverified identity, failed/skipped cannot certify"
+    },
+    {
+      "gate": "HOLD",
+      "id": "IDENTITY_NOT_SIGNATURE",
+      "observation": "Vercel session ID and command logs are provider evidence, not an Ed25519 credential or authorized cryptographic runner identity"
+    }
+  ],
+  "persistence": "READY_FOR_REMOTE_READBACK",
+  "schema": "RIO_E04_R007_TRAINING/1",
+  "type": "OPERATIONAL_EVIDENCE_NOT_MODEL_WEIGHT_TRAINING"
+}
