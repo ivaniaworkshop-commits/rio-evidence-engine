@@ -1,0 +1,44 @@
+{
+  "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "learning_persisted": "PENDING_REMOTE_AT_GENERATION",
+  "model_weights_updated": false,
+  "rules": [
+    {
+      "action": "re-pin exact new SHA after branch change; never certify branch name",
+      "name": "CONCURRENT_REBASE",
+      "observation": "E03 branch appeared at prior old SHA then advanced to new commit"
+    },
+    {
+      "action": "Reject old 374 receipt and R008 test logs when result candidate SHA differs",
+      "name": "OLD_RESULTS_REUSE_GUARD",
+      "observation": "18 new fail-closed tests and 23 prior synthetic prechecks passed"
+    },
+    {
+      "action": "strict 3.10 BLOCKED; preserve 11 skips; do not change dependency silently",
+      "name": "PYTHON310_RUNTIME_DEPENDENCY",
+      "observation": "torch==2.15.0+cpu has no cp310 wheel from configured indexes"
+    },
+    {
+      "action": "require normative acceptance or domain-specific semantic coverage; no automatic promotion",
+      "name": "R007_REVIEW_NOT_EQUALS_PASS",
+      "observation": "7 static scanner findings remain after 7 new bounded artifact checks"
+    },
+    {
+      "action": "treat as correct DENY, not independent evaluation PASS",
+      "name": "H08_NEGATIVE_SUCCESS",
+      "observation": "H08 exits 0 while reporting no independent holdout"
+    },
+    {
+      "action": "require cryptographic registered runner attestation; host availability cannot sign",
+      "name": "RUNNER_SOFTWARE_NOT_CANDIDATE",
+      "observation": "R007 scanner source and Vercel image hashes differ from evaluated commit SHA"
+    },
+    {
+      "action": "preserve HOLD until primary signed freeze and trust-store independent verify",
+      "name": "E03_UNSIGNED_FREEZE",
+      "observation": "Git commit metadata verification false, signed E03 freeze not found in consulted branches"
+    }
+  ],
+  "schema": "RIO_E04_R009_TRAINING/1",
+  "source": "new source commit 9efb59, not experimental R008"
+}
