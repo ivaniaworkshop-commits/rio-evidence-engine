@@ -1,0 +1,106 @@
+{
+  "schema": "RIO_E04_R010_NORMATIVE_RUNTIME_MATRIX/1",
+  "candidate_repo": "ivaniaworkshop-commits/rio-evidence-engine",
+  "candidate_repository_id": 1440005158,
+  "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+  "canon": {
+    "version": "V115",
+    "policy": "RIO_CI_CERO_FIRST_NON_ACTIONS_POLICY_V3/1.0",
+    "policy_sha256": "376f13f1c20f3dcccf1f6c69c9ea1d3ecdaefd1fd40664db1fd4fed364d5bb1f",
+    "mandatory_route": "PINNED_R007_STATIC_SCAN+LOCAL_DETERMINISTIC_GATES+PERSISTENCE_READBACK",
+    "github_actions": "DENY"
+  },
+  "source_contracts": [
+    {
+      "source": "README.md",
+      "rule": "Python 3.10+ syntax; stdlib CLI/demo no mandatory third-party dependencies",
+      "epistemic": "NORMATIVE_REPOSITORY_DOC",
+      "not_equivalent_to": "COMPLETE_TORCH_STRICT_SUITES_FOR_EVERY_VERSION"
+    },
+    {
+      "source": "model/MODEL_CARD.md",
+      "rule": "Optional PyTorch CPU required for neural commands",
+      "epistemic": "NORMATIVE_REPOSITORY_DOC"
+    },
+    {
+      "source": "model/requirements-cpu.txt",
+      "rule": "--index-url https://download.pytorch.org/whl/cpu; torch==2.15.0+cpu",
+      "epistemic": "EXACT_CANDIDATE_PIN"
+    },
+    {
+      "source": "scripts/run_strict_tests.py",
+      "rule": "torch + node + 3 checkpoints required; reject any failures/errors/skips/empty discovery",
+      "epistemic": "EXECUTABLE_GATE"
+    },
+    {
+      "source": ".github/workflows/h00-integrity.yml",
+      "rule": "strict-torch is a separate job with no explicit Python3.10 matrix; uses runner default interpreter",
+      "epistemic": "VERSIONED_WORKFLOW_DOC_ONLY_NOT_RUNNING_ACTIONS"
+    },
+    {
+      "source": "evaluation/H08_INDEPENDENT_GATE_R001.md",
+      "rule": "H08 is external capability advancement, not automatic parser-patch certification",
+      "epistemic": "SCOPE_OBSERVATION"
+    }
+  ],
+  "matrix": [
+    {
+      "runtime": "3.10.22",
+      "declared_pin": "torch==2.15.0+cpu",
+      "resolver": "UNSAT_CP310_NO_WHEEL",
+      "declared_pin_strict": "BLOCKED",
+      "standard_unittest": "243/254 PASS; 11 SKIP; NO FULL PASS",
+      "other_pin_experimental": "torch==2.9.1+cpu",
+      "alternate_strict": "254/254 PASS with NO SKIP, not candidate-pinned dependency",
+      "promotion": "DENY"
+    },
+    {
+      "runtime": "3.11.18",
+      "declared_pin": "torch==2.15.0+cpu",
+      "fresh_R009_strict": "254/254 PASS, 0 SKIP",
+      "classification": "HISTORICAL_R009_ATTESTATION_ONLY_NOT_RERUN_R010"
+    },
+    {
+      "runtime": "3.12.16",
+      "declared_pin": "torch==2.15.0+cpu",
+      "fresh_R009_strict": "254/254 PASS, 0 SKIP",
+      "classification": "HISTORICAL_R009_ATTESTATION_ONLY_NOT_RERUN_R010"
+    },
+    {
+      "runtime": "3.14.4",
+      "declared_pin": "torch==2.15.0+cpu",
+      "fresh_R009_strict": "254/254 PASS, 0 SKIP",
+      "classification": "HISTORICAL_R009_ATTESTATION_ONLY_NOT_RERUN_R010"
+    }
+  ],
+  "applicability_adjudication": {
+    "explicit_python310_torch_strict_obligation_in_v3_or_h00": "NOT_FOUND",
+    "python310_syntax_compatibility_obligation": "DECLARED_IN_README",
+    "python310_pinned_torch_suite": "NOT_PASSED",
+    "inference": "No evidence the optional PyTorch strict job must be multiplied across all advertised Python versions",
+    "policy_exception_created": false,
+    "owner_approval_for_scope": "NOT_OBSERVED",
+    "automatic_exemption": "DENY",
+    "safe_state": "HOLD_PENDING_AUTHORIZED_APPLICABILITY_DECISION"
+  },
+  "experimental": {
+    "sandbox": "sbx_yeSRKRxRerEs4GHKtLWnRXCoJM2x",
+    "host": "Vercel Sandbox, isolated; exact source commit",
+    "uv": "0.13.9",
+    "python": "3.10.22",
+    "declared_pin": "torch==2.15.0+cpu",
+    "wheel_error": "No cp310 wheel; cp311..cp315 only",
+    "alternate_pin": "torch==2.9.1+cpu",
+    "install": "PASS",
+    "strict_result": "254 PASS, 0 SKIP",
+    "strict_log_sha256": "17bee9988be2182a71edd7e9b20a03d40200d67c5ff398404223cbdf703c5c31",
+    "secondary_alt": "torch==2.8.0+cpu; resolution only, not installed",
+    "disclaimer": "Alternative does not satisfy candidate's declared pin; requires new approved candidate or policy"
+  },
+  "recommendation": {
+    "route": "Do not downgrade/re-pin candidate silently. Distinguish core Python3.10 compatibility from optional neural strict matrix. If torch strict under 3.10 is necessary, submit a reviewed version-conditional dependency change with new E03 SHA/tree/manifest, replay full suite and security review; otherwise obtain signed applicability decision without treating skipped tests as PASS.",
+    "next_step": "E01/E02 authorized normative applicability decision or E03 successor with pinned compatible dependency"
+  },
+  "overall": "HOLD"
+}
