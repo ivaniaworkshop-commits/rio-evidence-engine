@@ -1,0 +1,165 @@
+{
+  "schema": "CANDIDATE_CERTIFICATION_RECEIPT/E04-R010",
+  "receipt_kind": "UNSIGNED_BLOCKING_EVIDENCE_NOT_CERTIFICATION",
+  "objective": "FIRST_AUTHORIZED_PUBLICATION",
+  "status": "HOLD",
+  "certification": "NOT_GRANTED",
+  "authorization": "DENY",
+  "repository": {
+    "full_name": "ivaniaworkshop-commits/rio-evidence-engine",
+    "id": 1440005158
+  },
+  "candidate": {
+    "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+    "parent_sha": "da61765487ecafb192411ff42cb00475e65fc260",
+    "manifest_sha256": "96707afc30641d596a2aa8b80740200f827e6602c2c3e11012a265d6a2045b02",
+    "repo_id": 1440005158,
+    "source_modified_by_e04_r010": false
+  },
+  "normative": {
+    "effective_canon": "V115",
+    "ci_cero_v3_sha256": "376f13f1c20f3dcccf1f6c69c9ea1d3ecdaefd1fd40664db1fd4fed364d5bb1f",
+    "h00_sha_pinned_source": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "python310_torch_matrix_exigible": "NOT_EXPLICITLY_MANDATED_IN_RETRIEVED_CANON_OR_H00",
+    "python310_core_syntax_compatibility": "DECLARED",
+    "python310_torch_full_strict": "NOT_PASSED_WITH_DECLARED_PIN"
+  },
+  "e03_freeze": {
+    "sha256": "78dfc2864cd49391a8000a4561d5d654b03dd86d1b68606951513742a37b03d8",
+    "status": "EXACT_SOURCE_BYTE_INTEGRITY_VERIFIED_NOT_SIGNED",
+    "proposed_delta_sha256": "82d474cea28e180913406565ff2d319cc44268cde9b60e66c94d46816dd8c02b",
+    "authorized_delta_sha256": null,
+    "owner_webauthn_consent": null,
+    "executor_signature": null,
+    "publication": "DENY"
+  },
+  "prior_R009_reused_as_antecedents_not_new_tests": {
+    "py311": {
+      "passed": 254,
+      "skipped": 0
+    },
+    "py312": {
+      "passed": 254,
+      "skipped": 0
+    },
+    "py314": {
+      "passed": 254,
+      "skipped": 0
+    },
+    "manifest": {
+      "verified": 198,
+      "total": 198
+    },
+    "h00": {
+      "commands_exit_zero": 22,
+      "commands_total": 22,
+      "H08_internal_status": "BLOCKED_NO_EXTERNAL_HOLDOUT"
+    },
+    "adversarial_tests_passed": 18,
+    "source_evidence_zip_sha256": "137bc7c1db4f610415fe1d542dea229627deb9e9cc5285108ec90a1bab5d24a1",
+    "receipt_readback": "READBACK_PASS_HISTORICAL_ONLY"
+  },
+  "new_R010_runtime_experiment": {
+    "python": "3.10.22",
+    "uv": "0.13.9",
+    "architecture": "linux-x86_64",
+    "requested_dependency": "torch==2.15.0+cpu",
+    "requested_pin_wheel": "NOT_AVAILABLE_CP310",
+    "requested_pin_full_strict": "BLOCKED",
+    "alternate_dependency": "torch==2.9.1+cpu",
+    "alternate_dependency_254_test_suite": "PASS_NO_SKIPS",
+    "failed": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "log_sha256": "17bee9988be2182a71edd7e9b20a03d40200d67c5ff398404223cbdf703c5c31",
+    "recovered_from_GitHub_and_compared": "PASS",
+    "classification": "NON_NORMATIVE_DIAGNOSTIC_ONLY",
+    "candidate_modified": false,
+    "sandbox_session": "sbx_yeSRKRxRerEs4GHKtLWnRXCoJM2x",
+    "sandbox_status": "STOPPED_PROVIDER_READBACK"
+  },
+  "seven_scanner_reviews": {
+    "raw_r007_status": "REVIEW",
+    "count": 7,
+    "format_issue": "R007 extension allow-list excludes .pt and .jsonl",
+    "cross_reference_sha256_matches": 7,
+    "previous_domain_supplemental_checks": 7,
+    "format_specific_normative_acceptance": "MISSING",
+    "signed_exception": "MISSING",
+    "resolution": "HOLD_NOT_PROMOTED"
+  },
+  "h08": {
+    "external_holdout": "NOT_RECEIVED",
+    "evaluator_identity": "NOT_ATTESTED",
+    "sealed_cases": "NOT_RECEIVED",
+    "baseline_revision_frozen": "NOT_ATTESTED",
+    "candidate_sealed_execution": "NOT_ATTESTED",
+    "actual_independent_gain": "NOT_MEASURED",
+    "scope_to_parser_fix": "UNRESOLVED_APPLICABILITY",
+    "code_gate_always_candidate_promoted_false": true,
+    "status": "BLOCKED_NO_EXTERNAL_HOLDOUT"
+  },
+  "runner": {
+    "cryptographic_identity": "NOT_ACCREDITED",
+    "registered_public_key": null,
+    "signature": null,
+    "runner_software_sha256": null,
+    "r009_image_sha256": "ab5c366dfa74a8f0b32686114c4abaf24b5870ff6a1edb4ccb174eae85a556cd",
+    "scanner_sha256": "e891dcb956da328ec6c4d1cbaaff78d576d1f835dd92abeb7fab40e9b3ef0b1a",
+    "router_sha256": "789f76107dba6cc05dfbaef3a6e145b684ef14aa9dc27288bc35ee21483cc689",
+    "render_staging_service": "srv-dbutmjifngtc739q5rsg",
+    "render_staging_deploy_sha": "a308bc517af548d267a91de2ceebd1120b317367",
+    "render_sha_is_not_candidate_sha": true,
+    "neon_exact_candidate_signed_r023_receipt_count": 0,
+    "signed_certification_receipt": null
+  },
+  "primary_gates": [
+    {
+      "gate": "G_RUNTIME_310",
+      "state": "HOLD_PENDING_NORMATIVE_APPLICABILITY_OR_APPROVED_SUCCESSOR_PIN",
+      "reason": "cp310 absent for declared torch 2.15.0+cpu; never declare 11 historical SKIP PASS"
+    },
+    {
+      "gate": "G_SCANNER_R007",
+      "state": "HOLD_7_REVIEW",
+      "reason": "7 domain-evidence hash matches without an accredited format-aware acceptance policy"
+    },
+    {
+      "gate": "G_H08",
+      "state": "HOLD_NO_EXTERNAL_INDEPENDENT_HOLDOUT_OR_SIGNED_APPLICABILITY_DECISION",
+      "reason": "H08 capability semantics not proven by parser depth patch"
+    },
+    {
+      "gate": "G_RUNNER_SIGNATURE",
+      "state": "HOLD_NO_INDEPENDENTLY_REGISTERED_RUNNER_KEY",
+      "reason": "provider metadata and code hashes not cryptographic identity"
+    },
+    {
+      "gate": "G_OWNER_E01_E02",
+      "state": "HOLD",
+      "reason": "Freeze E03 preconsent; authorized_delta, signatures, WebAuthn, independent registrar absent"
+    }
+  ],
+  "evidence_written_to_branch": "rio/e04-r010-final-gate-resolution-20261201",
+  "readback_artifacts": [
+    "evidence/ci-cero/e04-r010/R010_PY310_EXPERIMENTAL_RESOLUTION.json",
+    "evidence/ci-cero/e04-r010/PY310_TORCH291_STRICT_LOG.gz.b64",
+    "evidence/ci-cero/e04-r010/R010_SEVEN_REVIEW_ADJUDICATION.json",
+    "evidence/ci-cero/e04-r010/R010_NORMATIVE_RUNTIME_MATRIX.json",
+    "evidence/ci-cero/e04-r010/R010_H08_INDEPENDENT_EVALUATOR_PROTOCOL.json",
+    "evidence/ci-cero/e04-r010/R010_RUNNER_CRYPTO_BINDING_GATE.json",
+    "evidence/ci-cero/e04-r010/R010_RUNTIME_WHEEL_TRAINING.md",
+    "evidence/ci-cero/e04-r010/R010_NONAPPLIED_DELTA_PROPOSAL.json"
+  ],
+  "e04_r010_actions": {
+    "code_in_candidate_changed": false,
+    "github_actions_started": false,
+    "main_modified": false,
+    "production_modified": false,
+    "signature_generated": false,
+    "certification_sent_to_e01_e02": false
+  },
+  "epistemic": "PERSISTED_HOLD_EVIDENCE_NOT_SIGNED_CERTIFICATE",
+  "signature": null
+}
