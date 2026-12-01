@@ -1,0 +1,95 @@
+{
+  "schema": "RIO_E04_R011_FINAL_PERSISTENCE_READBACK/1",
+  "classification": "GITHUB_EXACT_SOURCE_EVIDENCE_READBACK_AND_VERCEL_TERMINATION",
+  "candidate": {
+    "repository": "ivaniaworkshop-commits/rio-evidence-engine",
+    "id": 1440005158,
+    "sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+    "branch": "rio/e03-r007-candidate-parser-20261201",
+    "branch_still_exact": true
+  },
+  "main": {
+    "sha": "e85b1e808081510a8267457c9b4aafeca064cb36",
+    "modified_by_E04_R011": false
+  },
+  "evidence": {
+    "branch": "rio/e04-r011-format-aware-runner-evidence-20261201",
+    "head_before_this_record": "e5754f1111dfc046bc382fcd830f52ff5954f508",
+    "files_readback": [
+      {
+        "path": "tools/ci/r011_format_aware_checker.py",
+        "git_blob": "5506cb96ec9dc88ccc90fcaf04eaa535eeb94099",
+        "source_sha256": "4f5a2128b9652ebe355cfc476a4f213e2d9496395284a1106ce5f3ebe36ecc5f",
+        "readback": "PASS"
+      },
+      {
+        "path": "tests/test_r011_format_aware.py",
+        "git_blob": "27eeafc3946476e5915d5fb4bf85c08352dbba43",
+        "source_sha256": "57fa8b266e361e7f284291b10817f51bedba5d83eb069b4b174792829fd6c0af",
+        "readback": "PASS"
+      },
+      {
+        "path": "evidence/ci-cero/e04-r011/FORMAT_AWARE_RUN_REPORT.json",
+        "git_blob": "0931f918648e0f9d9cc932eedd58301a88816482",
+        "sha256": "2c9455593facffb3dc892e76d9cc1b0d04a8da62d5189107146a937ea5ce3c98",
+        "readback": "PASS"
+      },
+      {
+        "path": "evidence/ci-cero/e04-r011/FORMAT_AWARE_44_ADVERSARIAL.log",
+        "git_blob": "54ea64150bcbd87780896e8b28713428380512ef",
+        "sha256": "c356729bfaaff580a9f43786684d2fd17e91779c85886787852eb8c4bff3091e",
+        "readback": "PASS"
+      },
+      {
+        "path": "evidence/ci-cero/e04-r011/FORMAT_AWARE_RAW_STDOUT.log",
+        "git_blob": "a133672dd8b08fae0ac804bb058e8d47feb9d4bb",
+        "sha256": "656d1ea9c588adb85a5674c87f16b048780298bc883c2464e1e50c24109e2aa7",
+        "readback": "PASS"
+      },
+      {
+        "path": "evidence/ci-cero/e04-r011/CANDIDATE_CERTIFICATION_RECEIPT_R011.json",
+        "git_blob": "91cff4adbbb5eab9f95f288a0235424f13dc8afd",
+        "readback": "PASS"
+      }
+    ]
+  },
+  "execution": {
+    "session": "sbx_5YSfCbsRdsgNL03qUtHPrjVofvNV",
+    "provider": "Vercel",
+    "final_session_status": "stopped",
+    "stop_reason": "requested",
+    "network_at_stop": "deny-all",
+    "provider_stopped_at_unix_ms": 1796106500511,
+    "checker_exit": 0,
+    "adversarial_exit": 0,
+    "adversarial_passed": 44,
+    "format_passed": 7,
+    "source_tree_clean": true
+  },
+  "existing_runner_infrastructure": {
+    "r023_r031_neon_total_seals": 4,
+    "exact_candidate_seals": 0,
+    "runner_key_independently_registered": false,
+    "signature": null
+  },
+  "E06": {
+    "github_rio_matching_branches": 0,
+    "github_engine_matching_branches": 0,
+    "dictamen": "NOT_RETRIEVED",
+    "not_applicable_declared": false
+  },
+  "gates": {
+    "format_checker": "FORMAT_AWARE_CHECKER_TESTED",
+    "R007": "REVIEW_7_UNADJUDICATED",
+    "runtime_scope": "ADJUDICATION_PENDING",
+    "H08": "HOLD",
+    "runner_identity": "NOT_ACCREDITED",
+    "owner_authority": "HOLD",
+    "ci_cero": "HOLD"
+  },
+  "github_actions_started": false,
+  "production_modified": false,
+  "publication": "DENY",
+  "signed_certificate": null
+}
