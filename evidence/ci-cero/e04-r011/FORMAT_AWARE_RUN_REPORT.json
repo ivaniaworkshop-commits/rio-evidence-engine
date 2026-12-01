@@ -1,0 +1,221 @@
+{
+  "candidate_sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "checker_source_sha256": "4f5a2128b9652ebe355cfc476a4f213e2d9496395284a1106ce5f3ebe36ecc5f",
+  "ci_cero_certification": "HOLD",
+  "files": [
+    {
+      "adjudication": "SUPPLEMENTAL_ONLY_R007_REVIEW_PRESERVED",
+      "bytes": 12787,
+      "counts": {
+        "supported": 24,
+        "unsupported": 4
+      },
+      "format": "jsonl",
+      "path": "evaluation/semantic_fixture.jsonl",
+      "provenance": "CANDIDATE_BYTES_EXACT_SHA",
+      "sha256": "ccacc929761d2cb841f0b187a939198cf8f05660374a668e4d9f7b18a29cd0d2"
+    },
+    {
+      "adjudication": "SUPPLEMENTAL_ONLY_R007_REVIEW_PRESERVED",
+      "bytes": 72734,
+      "format": "pt",
+      "path": "model/byte_gru.pt",
+      "provenance": "CANDIDATE_BYTES_EXACT_SHA",
+      "restricted": {
+        "finite": true,
+        "parameter_count": 17344,
+        "shapes": {
+          "embedding.weight": [
+            256,
+            16
+          ],
+          "gru.bias_hh_l0": [
+            96
+          ],
+          "gru.bias_ih_l0": [
+            96
+          ],
+          "gru.weight_hh_l0": [
+            96,
+            32
+          ],
+          "gru.weight_ih_l0": [
+            96,
+            16
+          ],
+          "output.bias": [
+            256
+          ],
+          "output.weight": [
+            256,
+            32
+          ]
+        },
+        "tensor_count": 7,
+        "torch_version": "2.15.0+cpu",
+        "weights_only": true
+      },
+      "sha256": "a190c30ef90aa4bf21d92036d388c9c272fda73e7869f507648a6d053bb1ec29",
+      "static": {
+        "pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "pickle_opcode_count": 282,
+        "zip_crc": "PASS",
+        "zip_members": 13
+      }
+    },
+    {
+      "adjudication": "SUPPLEMENTAL_ONLY_R007_REVIEW_PRESERVED",
+      "bytes": 72940,
+      "format": "pt",
+      "path": "model/extraction_gru.pt",
+      "provenance": "CANDIDATE_BYTES_EXACT_SHA",
+      "restricted": {
+        "finite": true,
+        "parameter_count": 17344,
+        "shapes": {
+          "embedding.weight": [
+            256,
+            16
+          ],
+          "gru.bias_hh_l0": [
+            96
+          ],
+          "gru.bias_ih_l0": [
+            96
+          ],
+          "gru.weight_hh_l0": [
+            96,
+            32
+          ],
+          "gru.weight_ih_l0": [
+            96,
+            16
+          ],
+          "output.bias": [
+            256
+          ],
+          "output.weight": [
+            256,
+            32
+          ]
+        },
+        "tensor_count": 7,
+        "torch_version": "2.15.0+cpu",
+        "weights_only": true
+      },
+      "sha256": "71515bb4638bfe9e6fce922c7242746092a5a35920d8673bf74719eb473ecbfa",
+      "static": {
+        "pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "pickle_opcode_count": 289,
+        "zip_crc": "PASS",
+        "zip_members": 13
+      }
+    },
+    {
+      "adjudication": "SUPPLEMENTAL_ONLY_R007_REVIEW_PRESERVED",
+      "bytes": 73121,
+      "format": "pt",
+      "path": "model/weighted_extraction_gru.pt",
+      "provenance": "CANDIDATE_BYTES_EXACT_SHA",
+      "restricted": {
+        "finite": true,
+        "parameter_count": 17344,
+        "shapes": {
+          "embedding.weight": [
+            256,
+            16
+          ],
+          "gru.bias_hh_l0": [
+            96
+          ],
+          "gru.bias_ih_l0": [
+            96
+          ],
+          "gru.weight_hh_l0": [
+            96,
+            32
+          ],
+          "gru.weight_ih_l0": [
+            96,
+            16
+          ],
+          "output.bias": [
+            256
+          ],
+          "output.weight": [
+            256,
+            32
+          ]
+        },
+        "tensor_count": 7,
+        "torch_version": "2.15.0+cpu",
+        "weights_only": true
+      },
+      "sha256": "828555a6cc298d62f2549516721088a52eca2c38a51268d13c5f18cc7f24fb95",
+      "static": {
+        "pickle_globals": [
+          "collections OrderedDict",
+          "torch FloatStorage",
+          "torch._utils _rebuild_tensor_v2"
+        ],
+        "pickle_opcode_count": 289,
+        "zip_crc": "PASS",
+        "zip_members": 13
+      }
+    },
+    {
+      "adjudication": "SUPPLEMENTAL_ONLY_R007_REVIEW_PRESERVED",
+      "bytes": 111702,
+      "counts": {
+        "supported": 128,
+        "unsupported": 0
+      },
+      "format": "jsonl",
+      "path": "training/answer_matrix.jsonl",
+      "provenance": "CANDIDATE_BYTES_EXACT_SHA",
+      "sha256": "067a0ecff1d59f2b7b8c1807e45652850729fa811cf9ae29155e14dc4577fca3"
+    },
+    {
+      "adjudication": "SUPPLEMENTAL_ONLY_R007_REVIEW_PRESERVED",
+      "bytes": 69735,
+      "counts": {
+        "supported": 78,
+        "unsupported": 16
+      },
+      "format": "jsonl",
+      "path": "training/extraction_dev.jsonl",
+      "provenance": "CANDIDATE_BYTES_EXACT_SHA",
+      "sha256": "5d71ad4b3292b1ce3c940e71df1416e879d7808dcab5de841c80b3a832a95b1f"
+    },
+    {
+      "adjudication": "SUPPLEMENTAL_ONLY_R007_REVIEW_PRESERVED",
+      "bytes": 250732,
+      "counts": {
+        "supported": 282,
+        "unsupported": 48
+      },
+      "format": "jsonl",
+      "path": "training/extraction_train.jsonl",
+      "provenance": "CANDIDATE_BYTES_EXACT_SHA",
+      "sha256": "73f66636a300783aee948c0061cf3d7cf64452355d9c4efb776fa70a284c7994"
+    }
+  ],
+  "format_gate": "PASS_7_OF_7_SCOPE_PINNED",
+  "manifest_sha256": "96707afc30641d596a2aa8b80740200f827e6602c2c3e11012a265d6a2045b02",
+  "normative_r007": "REVIEW_7_OF_7_UNCHANGED",
+  "r007_seven_reviews_rewritten": false,
+  "repo": "ivaniaworkshop-commits/rio-evidence-engine",
+  "repository_id": 1440005158,
+  "scanner_r007": "REVIEW_PRESERVED",
+  "schema": "RIO_E04_R011_FORMAT_AWARE/1.0",
+  "signed_authority": "NOT_PROVIDED",
+  "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f"
+}
