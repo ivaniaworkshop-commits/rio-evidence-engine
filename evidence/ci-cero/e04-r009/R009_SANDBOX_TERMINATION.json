@@ -1,0 +1,21 @@
+{
+  "schema": "RIO_E04_R009_SANDBOX_TERMINATION_READBACK/1",
+  "classification": "PROVIDER_OPERATION_OBSERVED_NOT_CRYPTOGRAPHIC_RUNNER_ATTESTATION",
+  "provider": "VERCEL_SANDBOX",
+  "sandbox_session_id": "sbx_p4mofTknU8NVUi0ctV4bEN7DArns",
+  "provider_status": "stopped",
+  "provider_stop_reason": "requested",
+  "provider_stopped_at_unix_milliseconds": 1796103389301,
+  "network_policy_at_stop": "deny-all",
+  "candidate_sha_verified_pre_stop": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+  "candidate_tree_sha_verified_pre_stop": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+  "evidence_archive_sha256_remote_reconstructed": "137bc7c1db4f610415fe1d542dea229627deb9e9cc5285108ec90a1bab5d24a1",
+  "e03_r007_freeze_receipt_sha256": "78dfc2864cd49391a8000a4561d5d654b03dd86d1b68606951513742a37b03d8",
+  "e03_proposed_delta_sha256_verified": "82d474cea28e180913406565ff2d319cc44268cde9b60e66c94d46816dd8c02b",
+  "e03_authorized_delta_sha256": null,
+  "runner_cryptographic_identity": "NOT_ACCREDITED",
+  "ci_cero_certification": "HOLD",
+  "github_actions_started_by_e04": false,
+  "main_modified_by_e04": false,
+  "production_modified_by_e04": false
+}
