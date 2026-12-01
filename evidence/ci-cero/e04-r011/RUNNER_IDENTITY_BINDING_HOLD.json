@@ -1,0 +1,88 @@
+{
+  "schema": "RIO_E04_R011_RUNNER_ATTESTATION_BINDING/1",
+  "type": "UNSIGNED_ATTESTATION_PROPOSAL_NOT_CERTIFICATE",
+  "status": "RUNNER_IDENTITY_NOT_ACCREDITED",
+  "candidate": {
+    "repository": "ivaniaworkshop-commits/rio-evidence-engine",
+    "repository_id": 1440005158,
+    "sha": "9efb59c2c654d120eec47b6c70d1d8b20cf3ce70",
+    "tree_sha": "4ab1e36e9d3f23c0ae8983477ad938954efd150f",
+    "manifest_sha256": "96707afc30641d596a2aa8b80740200f827e6602c2c3e11012a265d6a2045b02",
+    "freeze_sha256": "78dfc2864cd49391a8000a4561d5d654b03dd86d1b68606951513742a37b03d8",
+    "proposed_delta_sha256": "82d474cea28e180913406565ff2d319cc44268cde9b60e66c94d46816dd8c02b"
+  },
+  "policy": {
+    "schema": "RIO_CI_CERO_FIRST_NON_ACTIONS_POLICY_V3/1.0",
+    "sha256": "376f13f1c20f3dcccf1f6c69c9ea1d3ecdaefd1fd40664db1fd4fed364d5bb1f",
+    "R007_scanner_sha256": "e891dcb956da328ec6c4d1cbaaff78d576d1f835dd92abeb7fab40e9b3ef0b1a"
+  },
+  "runner_observed": {
+    "host": "VERCEL_SANDBOX",
+    "session_id": "sbx_5YSfCbsRdsgNL03qUtHPrjVofvNV",
+    "environment": "node22/amd64 sandbox; Python 3.12.16; torch 2.15.0+cpu",
+    "network_at_final_tests": "deny-all",
+    "host_image_digest": "NOT_OBSERVED",
+    "registered_runner_key_id": null,
+    "registered_runner_public_key": null,
+    "owner_approved_runner_identity": false,
+    "signature": null,
+    "host_attestation": "NOT_AVAILABLE",
+    "software_component_sha256": {
+      "checker": "4f5a2128b9652ebe355cfc476a4f213e2d9496395284a1106ce5f3ebe36ecc5f",
+      "adversarial_suite": "57fa8b266e361e7f284291b10817f51bedba5d83eb069b4b174792829fd6c0af"
+    },
+    "runner_composite_software_sha256": "NOT_ATTESTED_FULL_IMAGE_UNRESOLVED"
+  },
+  "new_execution": {
+    "scope": "SEVEN_FORMAT_FILES_ONLY_NOT_FULL_254_TEST_SUITE",
+    "format_checker_exit": 0,
+    "format_files_passed": 7,
+    "format_report_sha256": "2c9455593facffb3dc892e76d9cc1b0d04a8da62d5189107146a937ea5ce3c98",
+    "format_stdout_sha256": "656d1ea9c588adb85a5674c87f16b048780298bc883c2464e1e50c24109e2aa7",
+    "adversarial_test_exit": 0,
+    "adversarial_test_count": 44,
+    "adversarial_log_sha256": "c356729bfaaff580a9f43786684d2fd17e91779c85886787852eb8c4bff3091e",
+    "R007_prior_reviews": 7,
+    "R011_companion_validations": 7,
+    "semantic_equivalence_to_R007": false
+  },
+  "r023_r031_existing": {
+    "source_repository": "ivaniaworkshop-commits/rio",
+    "source_branch": "rio/ci-cero/r032-neon-r031-live-readback-20261119",
+    "R023_entry": "services/ci-cero-mcp-r001/scripts/rio-ci-zero-evidence-agent-r023.js",
+    "R023_source_git_blob": "5dd4469c1c6d67917938042e12edf994072acab5",
+    "R023_requires_repo_subdir": "services/ci-cero-mcp-r001",
+    "R023_requires_package_name": "rio-ci-cero-mcp",
+    "R023_scope": "Bounded node --test of service repo, not a universal checker, not applicable to python evidence-engine without separately authorized bounded adapter",
+    "R031_signer": "services/ci-cero-mcp-r001/scripts/rio-ci-zero-r031-hmac-receipt.js",
+    "R031_source_git_blob": "41b19a10365b1ab61cd30f5ea95ff8c55b84b8e5",
+    "R031_algorithm": "HMAC-SHA256",
+    "R031_key_required": "RIO_CI_CERO_R023_RECEIPT_HMAC_KEY_B64",
+    "R031_key_present_in_this_execution": "NOT_OBSERVED_NOT_REQUESTED",
+    "R031_sig_context": "RIO_CI_CERO_R031_HMAC_SHA256_V1\\n",
+    "R031_seals_only_valid_R023_FRESH_TESTS_PASS": true,
+    "R031_local_receipt_signing_identity_host_attested": false,
+    "R031_durable_store": "services/ci-cero-mcp-r001/lib/r031-durable-store.js",
+    "R031_staging_gate_requires_service_sha_equal_head_sha": true,
+    "R031_staging_service_id": "srv-dbutmjifngtc739q5rsg",
+    "R031_staging_deploy_sha": "a308bc517af548d267a91de2ceebd1120b317367",
+    "candidate_not_equal_staging_service_sha": true,
+    "neon_table": "rio_ci_cero_r031.signed_r023_receipts",
+    "neon_total_historical_seals": 4,
+    "neon_exact_candidate_seals": 0
+  },
+  "required_admission": [
+    "E01/E02 explicit authorization of format-specific trusted runner and signed normative review decision",
+    "Independently registered signing identity and pin for runner image/software/checker SHA",
+    "Fresh challenge nonce, time bound, revocation and role readback",
+    "Bounded R023-style evidence agent adapted only for Python format checker for candidate SHA, not arbitrary execution",
+    "R031 signer staging identity/policy changes only after authorized adaptation; never recycle old symmetric HMAC as externally registered attested identity",
+    "Independent reader retrieves exact signed bytes with checked signature and scope",
+    "Keep format report technical only; R007 review 7 requires external authorized disposition",
+    "Do not sign if Python scope/H08 unresolved"
+  ],
+  "decision": "NOT_SIGNED",
+  "signed_receipt": null,
+  "ci_cero_certification": "HOLD",
+  "publication": "DENY"
+}
