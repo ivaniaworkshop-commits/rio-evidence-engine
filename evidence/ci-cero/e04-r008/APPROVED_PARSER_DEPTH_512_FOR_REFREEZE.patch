@@ -1,0 +1,35 @@
+diff --git a/rio_evidence/core.py b/rio_evidence/core.py
+index f10b16a..76a7cb3 100644
+--- a/rio_evidence/core.py
++++ b/rio_evidence/core.py
+@@ -295,7 +295,30 @@ def read_events(path):
+                 raise ValueError('duplicate JSON key')
+             result[key] = value
+         return result
++    # Deterministic resource guard independent of CPython json decoder recursion.
++    def excessive_json_depth(text, limit=512):
++        depth, quoted, escaped = 0, False, False
++        for char in text:
++            if quoted:
++                if escaped:
++                    escaped = False
++                elif char == '\\':
++                    escaped = True
++                elif char == '"':
++                    quoted = False
++            elif char == '"':
++                quoted = True
++            elif char in '[{':
++                depth += 1
++                if depth > limit:
++                    return True
++            elif char in ']}':
++                depth = max(0, depth - 1)
++        return False
++
+     for line in raw_bytes.decode('utf-8').splitlines():
++        if excessive_json_depth(line):
++            raise ValueError('journal JSON nesting too deep')
+         try:
+             row = json.loads(line, object_pairs_hook=unique_object)
+         except RecursionError as error:
