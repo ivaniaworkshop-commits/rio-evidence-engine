@@ -2,9 +2,9 @@
 """R011 adversarial tests for fixed-input format checker. No 254-test rerun."""
 import copy,hashlib,io,json,os,pathlib,pickle,random,subprocess,sys,tempfile,unittest,warnings,zipfile
 from unittest import mock
-sys.path.insert(0,"/tmp/r011")
+sys.path.insert(0,str(pathlib.Path(os.environ.get("RIO_R011_CHECKER_DIR",str(pathlib.Path(__file__).resolve().parents[1]/"tools/ci")))))
 import r011_format_aware_checker as c
-ROOT=pathlib.Path("/vercel/rio-evidence-engine")
+ROOT=pathlib.Path(os.environ["RIO_R011_CANDIDATE_ROOT"]).resolve()
 class GuardTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -198,7 +198,7 @@ class GuardTests(unittest.TestCase):
         with mock.patch.object(c.subprocess,"run",side_effect=self._git_fake(c.CANDIDATE,c.TREE,dirty=" M rio_evidence/core.py")):
             self.failed(lambda:c.no_core_mutation(ROOT),"CANDIDATE_DIRTY")
     def test_44_checker_does_not_sign_or_promote(self):
-        j=json.loads(pathlib.Path("/tmp/r011/format_report.json").read_text())
+        j=json.loads(pathlib.Path(os.environ["RIO_R011_REPORT_PATH"]).read_text())
         self.assertEqual(j["format_gate"],"PASS_7_OF_7_SCOPE_PINNED")
         self.assertEqual(j["normative_r007"],"REVIEW_7_OF_7_UNCHANGED")
         self.assertEqual(j["ci_cero_certification"],"HOLD")
